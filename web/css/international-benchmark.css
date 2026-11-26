@@ -1,0 +1,381 @@
+/* International Farmland Benchmark & Arbitrage Showcase */
+.intl-showcase-section {
+  width: calc(100% - 3rem);
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 3rem 2.5rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7f4 100%);
+  border: 1px solid #d7e3da;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(27, 67, 50, 0.05);
+}
+
+.intl-showcase-header {
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto 2.5rem;
+}
+
+.intl-showcase-header .eyebrow {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  background: #e8f3ec;
+  color: #1b4332;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-radius: 99px;
+  margin-bottom: 0.85rem;
+  border: 1px solid #c4ded0;
+}
+
+.intl-showcase-header h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  color: #143023;
+  margin-bottom: 1rem;
+  line-height: 1.25;
+}
+
+.intl-showcase-header p {
+  color: #4a5c52;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* 5 Comparison Cards Grid */
+.intl-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.intl-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #dde5e0;
+  border-radius: 12px;
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.intl-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  border-color: #a8c5b3;
+}
+
+.intl-card-flag {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.intl-card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1f3629;
+  margin-bottom: 0.25rem;
+}
+
+.intl-card-sub {
+  font-size: 0.8rem;
+  color: #66756d;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+  min-height: 2.2rem;
+}
+
+.intl-card-price {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1b4332;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.85rem;
+}
+
+.intl-card-bar-track {
+  height: 8px;
+  background: #edf2ee;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.intl-card-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #719b84, #2d6a4f);
+  border-radius: 99px;
+}
+
+.intl-card-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.intl-card-chip {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: 6px;
+  background: #f0f4f1;
+  color: #2b4536;
+  border: 1px solid #d4e0d8;
+  line-height: 1.35;
+}
+
+.intl-card-chip.rating {
+  background: #eef3f9;
+  color: #1d3d63;
+  border-color: #d1deed;
+}
+
+.intl-card-chip.risk {
+  background: #fff5ea;
+  color: #8c531b;
+  border-color: #f2dec4;
+}
+
+.intl-card-chip.discount {
+  background: #dcfce7;
+  color: #14532d;
+  border-color: #86efac;
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-align: center;
+  padding: 0.35rem 0.5rem;
+}
+
+/* Featured Card: This property */
+.intl-card.featured {
+  background: #fffdf8;
+  border: 2px solid #c99e52;
+  box-shadow: 0 8px 24px rgba(201, 158, 82, 0.15);
+  transform: scale(1.02);
+}
+
+.intl-card.featured:hover {
+  transform: scale(1.04) translateY(-3px);
+  border-color: #a87e35;
+}
+
+.intl-card-ribbon {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, #b8863b, #8a5d1b);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.85rem;
+  border-radius: 99px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.intl-card.featured .intl-card-bar-fill {
+  background: linear-gradient(90deg, #d4a373, #a0723a);
+}
+
+.intl-card.featured .intl-card-price {
+  color: #8a5d1b;
+}
+
+/* Arbitrage Simulator Widget */
+.intl-arbitrage-box {
+  background: #173628;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 2.2rem 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 10px 25px rgba(23, 54, 40, 0.2);
+}
+
+.intl-arbitrage-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.intl-arbitrage-header h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  color: #f4e8c1;
+  margin-bottom: 0.5rem;
+}
+
+.intl-arbitrage-header p {
+  color: #d1dfd6;
+  font-size: 0.95rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.intl-sim-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 1.75rem;
+}
+
+.intl-sim-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  padding: 0.65rem 1.15rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.intl-sim-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.intl-sim-btn.active {
+  background: #d4a373;
+  color: #173628;
+  border-color: #d4a373;
+  font-weight: 750;
+  box-shadow: 0 4px 12px rgba(212, 163, 115, 0.35);
+}
+
+.intl-sim-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.intl-sim-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.intl-sim-label {
+  font-size: 0.78rem;
+  color: #a8c5b3;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+}
+
+.intl-sim-val {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.intl-sim-val.highlight {
+  color: #7ee787;
+}
+
+.intl-sim-val.gold {
+  color: #f4d06f;
+}
+
+.intl-sim-note {
+  font-size: 0.8rem;
+  color: #c0d4c7;
+  margin-top: 0.25rem;
+}
+
+/* Institutional Pillars Grid */
+.intl-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2.2rem;
+}
+
+.intl-pillar-card {
+  background: #ffffff;
+  border: 1px solid #dce5df;
+  border-radius: 10px;
+  padding: 1.4rem;
+}
+
+.intl-pillar-icon {
+  font-size: 1.6rem;
+  margin-bottom: 0.6rem;
+  display: block;
+}
+
+.intl-pillar-card h4 {
+  font-size: 1.05rem;
+  color: #1b4332;
+  margin-bottom: 0.5rem;
+}
+
+.intl-pillar-card p {
+  font-size: 0.88rem;
+  color: #55665c;
+  line-height: 1.6;
+}
+
+/* CTA Footer */
+.intl-showcase-actions {
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.intl-showcase-actions .btn {
+  display: inline-block;
+  padding: 0.95rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.intl-showcase-actions .btn-primary {
+  background: #1b4332;
+  color: #ffffff;
+  border: 1px solid #1b4332;
+}
+
+.intl-showcase-actions .btn-primary:hover {
+  background: #2d6a4f;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(27, 67, 50, 0.2);
+}
+
+@media (max-width: 768px) {
+  .intl-showcase-section {
+    width: calc(100% - 1.5rem);
+    padding: 2rem 1.25rem;
+    margin: 2rem auto;
+  }
+  .intl-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .intl-card.featured {
+    transform: none;
+  }
+  .intl-card.featured:hover {
+    transform: translateY(-2px);
+  }
+  .intl-sim-toggles {
+    flex-direction: column;
+  }
+  .intl-sim-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

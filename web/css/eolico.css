@@ -1,0 +1,138 @@
+/* Dedicated styling for eolico.html */
+.eolic-report { background: #f8f8f2; }
+.report-topline, .report-actions {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.report-topline { color: #526559; font-size: 0.9rem; }
+.report-back { color: var(--primary); font-weight: 650; text-underline-offset: 0.25em; }
+.report-section { border-bottom: 0; }
+.report-section > .section { padding-top: 3rem; padding-bottom: 2rem; }
+.report-heading { text-align: left; margin-left: 0 !important; }
+.report-heading h1 {
+  color: var(--primary);
+  font-size: clamp(2rem, 4.3vw, 3.25rem);
+  line-height: 1.15;
+  margin: 0.65rem 0 1.15rem;
+  max-width: 25ch;
+}
+.report-heading > p { max-width: 75ch; font-size: 1.05rem; line-height: 1.75; color: #495e52; }
+
+.eolic-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.eolic-stat-card {
+  background: #ffffff;
+  border: 1px solid #dbe2dc;
+  border-radius: 10px;
+  padding: 1.3rem;
+  text-align: center;
+}
+.eolic-stat-card strong {
+  display: block;
+  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+  color: var(--primary);
+  margin-bottom: 0.4rem;
+}
+.eolic-stat-card span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #617366;
+}
+
+.eolic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.eolic-card {
+  background: #ffffff;
+  border: 1px solid #dce4de;
+  border-radius: 12px;
+  padding: 2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+}
+.eolic-card h3 {
+  font-size: 1.25rem;
+  color: var(--primary);
+  margin-bottom: 0.85rem;
+  line-height: 1.35;
+}
+.eolic-card p {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #4a5c50;
+  margin-bottom: 1.2rem;
+  flex-grow: 1;
+}
+
+.eolic-caution {
+  margin: 2.5rem 0;
+  padding: 1.5rem 1.8rem;
+  border-radius: 10px;
+  background: #f1ede3;
+  border: 1px solid #d4c8b2;
+  border-left: 4px solid #98712f;
+  color: #556358;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.eolic-legal {
+  background: #ffffff;
+  border: 1px solid #dce4de;
+  border-radius: 12px;
+  padding: 2.2rem;
+  margin-bottom: 2.5rem;
+}
+.eolic-legal h3 {
+  font-size: 1.4rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+.eolic-legal p {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #4a5c50;
+}
+.source-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.5rem;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+}
+.source-links a {
+  color: var(--primary);
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.report-actions {
+  justify-content: flex-start;
+  padding-top: 0.75rem;
+  padding-bottom: 3rem;
+  gap: 1.5rem;
+}
+
+@media (max-width: 980px) {
+  .eolic-grid { grid-template-columns: 1fr; }
+  .eolic-stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 580px) {
+  .eolic-stats-grid { grid-template-columns: 1fr; }
+  .report-topline, .report-actions { padding-inline: 1rem; }
+  .report-actions .btn { width: 100%; text-align: center; }
+}

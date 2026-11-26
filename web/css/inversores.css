@@ -1,0 +1,45 @@
+/* Investor hub: the common property identity with a focused analytical layout. */
+.hub-hero { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.75fr); gap: 4rem; align-items: center; padding-top: 4rem; padding-bottom: 3.5rem; }
+.hub-hero h1 { color: var(--primary); font-size: clamp(2.5rem, 4.5vw, 4rem); line-height: 1.08; letter-spacing: -0.04em; margin: 1rem 0 1.5rem; }
+.hub-hero-copy > p { color: #53635b; font-size: 1.1rem; max-width: 58ch; }
+.hub-section-links { display: flex; align-items: center; gap: 1rem 1.4rem; flex-wrap: wrap; margin-top: 2rem; }
+.hub-section-links > a:not(.btn) { color: var(--primary); text-underline-offset: 0.3em; font-size: 0.85rem; font-weight: 600; }
+.hub-property { border: 1px solid var(--border); border-radius: 16px; background: #fff; overflow: hidden; }
+.hub-property img { display: block; width: 100%; height: 165px; object-fit: cover; }
+.hub-property > div { padding: 1.25rem; }
+.hub-property small { display: block; font-size: 0.62rem; letter-spacing: 0.1em; color: #53635b; }
+.hub-property strong { display: block; font-size: 1.4rem; color: var(--primary); margin: 0.3rem 0; }
+.hub-property p, .hub-property a { font-size: 0.8rem; color: #53635b; }
+.hub-property a { display: inline-block; color: var(--primary); margin-top: 0.9rem; text-underline-offset: 0.25em; }
+.hub-dual { border-top: 1px solid var(--border); padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.hub-heading h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin: 0.5rem 0 1.5rem; color: var(--primary); }
+.hub-engines { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.hub-engines article { position: relative; background: #eaf0e9; border: 1px solid #dae3d7; border-radius: 12px; padding: 1.75rem; }
+.engine-number { color: #65785d; font-size: 0.8rem; letter-spacing: 0.1em; }
+.hub-engines h3 { color: var(--primary); margin: 0.8rem 0; font-size: 1.2rem; }
+.hub-engines p { color: #4c5e52; font-size: 0.9rem; }
+.hub-note { font-size: 0.82rem; color: #53635b; margin-top: 1rem; max-width: 110ch; }
+.investor-page .section-header { max-width: 850px; margin: 0 0 2rem; text-align: left; }
+.investor-page .section-header h2 { line-height: 1.2; margin: 0.6rem 0 1rem; }
+.investor-page .section-header p { font-size: 1rem; }
+.hub-markets, .hub-land { padding-top: 3rem; }
+.hub-land .market-panel { margin: 0; box-shadow: none; }
+.hub-land .market-panel > h3 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 500; }
+.land-cagr-note { background: #f2f4eb; border-left: 3px solid #758660; padding: 1rem; font-size: 0.85rem; }
+.hub-next { display: flex; align-items: center; justify-content: space-between; gap: 2rem; border-top: 1px solid var(--border); padding-top: 2.5rem; padding-bottom: 3rem; }
+.hub-next h2 { color: var(--primary); font-size: 1.7rem; line-height: 1.2; }
+.hub-next p { max-width: 65ch; color: #53635b; font-size: 0.9rem; margin-top: 0.8rem; }
+.hub-next .btn { flex-shrink: 0; }
+@media (max-width: 800px) {
+  .hub-hero { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
+  .hub-property { display: grid; grid-template-columns: 1fr 1fr; }
+  .hub-property img { height: 100%; min-height: 170px; }
+  .hub-engines { grid-template-columns: 1fr; }
+  .hub-next { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 420px) {
+  .hub-property { grid-template-columns: 1fr; }
+  .hub-property img { height: 150px; min-height: 0; }
+  .hub-hero h1 { font-size: 2.3rem; }
+  .hub-section-links .btn { width: 100%; justify-content: center; }
+}

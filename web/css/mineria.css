@@ -1,0 +1,56 @@
+/* Dedicated report layout; shared navigation and assistant use style.css. */
+.report-brand { text-decoration: none; }
+.report-topline, .report-actions {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.report-topline { color: #526559; font-size: 0.9rem; }
+.report-back { color: var(--primary); font-weight: 650; text-underline-offset: 0.25em; }
+.report-section { border-bottom: 0; }
+.report-section > .section { padding-top: 3rem; padding-bottom: 2rem; }
+.report-heading { text-align: left; margin-left: 0 !important; }
+.report-heading h1 {
+  color: var(--primary);
+  font-size: clamp(2rem, 4.3vw, 3.25rem);
+  line-height: 1.15;
+  margin: 0.65rem 0 1.15rem;
+  max-width: 20ch;
+}
+.report-heading > p { max-width: 70ch; }
+.report-section .mining-card h2 {
+  margin-bottom: 0.85rem;
+  font-size: 1.2rem;
+  color: var(--primary);
+  line-height: 1.4;
+}
+.report-section .mining-legal h2 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: var(--primary);
+  line-height: 1.3;
+}
+.report-section .mining-rights h3 { font-size: 1.15rem; }
+.report-section .mining-legal p, .report-section .mining-card p { max-width: 80ch; }
+.report-section .source-links a { overflow-wrap: anywhere; }
+.report-actions { justify-content: flex-start; padding-top: 0.75rem; padding-bottom: 3rem; gap: 1.5rem; }
+.mining-report a:focus-visible, .mining-report button:focus-visible {
+  outline: 3px solid #a76e29;
+  outline-offset: 4px;
+}
+@media (max-width: 1024px) and (min-width: 769px) {
+  .report-section .mining-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .report-section .mining-card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 580px) {
+  .report-topline, .report-actions { padding-inline: 1rem; }
+  .report-topline { gap: 0.5rem; }
+  .report-section > .section { padding-top: 2rem; }
+  .report-section .mining-legal h2 { font-size: 1.4rem; }
+  .report-actions .btn { width: 100%; justify-content: center; text-align: center; }
+}

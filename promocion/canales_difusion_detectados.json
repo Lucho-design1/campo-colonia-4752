@@ -1,0 +1,126 @@
+{
+  "canales": [
+    {
+      "categoria": "Portales Inmobiliarios y Clasificados (Uruguay)",
+      "plataforma": "MercadoLibre Inmuebles Uruguay",
+      "url": "https://inmuebles.mercadolibre.com.uy/campos-chacras/venta/",
+      "tipo_acceso": "Gratuito / Pago (publicación directa)",
+      "alcance": "Masivo nacional y regional (Argentina)",
+      "accion_recomendada": "Publicar con título SEO preparado en promocion/textos_portales.md"
+    },
+    {
+      "categoria": "Portales Inmobiliarios y Clasificados (Uruguay)",
+      "plataforma": "Gallito Luis Inmuebles",
+      "url": "https://www.gallito.com.uy/inmuebles/campos",
+      "tipo_acceso": "Clasificado web directo",
+      "alcance": "Alta penetración en inversores locales y empresas montevideanas",
+      "accion_recomendada": "Cargar ficha resumida y teléfono directo de Luciano"
+    },
+    {
+      "categoria": "Portales Inmobiliarios y Clasificados (Uruguay)",
+      "plataforma": "InfoCasas Campos",
+      "url": "https://www.infocasas.com.uy/venta/campos",
+      "tipo_acceso": "Portal inmobiliario",
+      "alcance": "Público inversor residencial y corporativo",
+      "accion_recomendada": "Subir las 10 fotos oficiales y destacar renta activa"
+    },
+    {
+      "categoria": "Portales Especializados en Tierra y Agro",
+      "plataforma": "Campos de la Cuenca / TodoElCampo",
+      "url": "https://www.todoelcampo.com.uy/",
+      "tipo_acceso": "Directorio agropecuario",
+      "alcance": "Productores rurales, ingenieros agrónomos y contratistas de Uruguay",
+      "accion_recomendada": "Publicar en sección clasificados agropecuarios"
+    },
+    {
+      "categoria": "Portales Especializados en Tierra y Agro",
+      "plataforma": "Portal Rural Uruguay",
+      "url": "https://www.portalrural.com.uy/",
+      "tipo_acceso": "Portal especializado en compraventa rural",
+      "alcance": "Productores ganaderos y lecheros de Colonia y San José",
+      "accion_recomendada": "Enviar ficha con padrones 371 y 372 e índice CONEAT 97"
+    },
+    {
+      "categoria": "Portales Internacionales (Inversores Extranjeros)",
+      "plataforma": "LandSearch / Farms & Farmland Global",
+      "url": "https://www.landsearch.com/",
+      "tipo_acceso": "Registro de propiedades internacionales",
+      "alcance": "Inversores de EE.UU. y Europa buscando tierra productiva en Latam",
+      "accion_recomendada": "Cargar versión en inglés preparada en promocion/textos_portales.md"
+    },
+    {
+      "categoria": "Portales Internacionales (Inversores Extranjeros)",
+      "plataforma": "Point2Homes International Farmland",
+      "url": "https://www.point2homes.com/",
+      "tipo_acceso": "Listado internacional de real estate",
+      "alcance": "Compradores transfronterizos buscando Grado de Inversión en Uruguay",
+      "accion_recomendada": "Cargar ficha internacional en inglés"
+    },
+    {
+      "categoria": "Comunidades y Grupos en Redes Sociales (Orgánico)",
+      "plataforma": "Facebook Groups: Campos en Venta en Uruguay",
+      "url": "https://www.facebook.com/groups/camposuruguay/",
+      "tipo_acceso": "Comunidad abierta / Grupos de compra directa",
+      "alcance": "Más de 25.000 miembros del sector agropecuario uruguayo y argentino",
+      "accion_recomendada": "Postear foto_02.jpg + texto corto directo a WhatsApp"
+    },
+    {
+      "categoria": "Comunidades y Grupos en Redes Sociales (Orgánico)",
+      "plataforma": "Facebook Groups: Productores Rurales de Colonia y Soriano",
+      "url": "https://www.facebook.com/groups/productorescolonia/",
+      "tipo_acceso": "Grupo de productores de la zona",
+      "alcance": "Vecinos de Rosario, Colonia Valdense, La Paz y Tarariras",
+      "accion_recomendada": "Compartir como oportunidad lindera con aptitud agrícola"
+    },
+    {
+      "categoria": "Comunidades y Grupos en Redes Sociales (Orgánico)",
+      "plataforma": "LinkedIn Agro & Real Estate Uruguay",
+      "url": "https://www.linkedin.com/",
+      "tipo_acceso": "Red profesional",
+      "alcance": "Fondos de inversión, family offices y directores de agronegocios",
+      "accion_recomendada": "Publicar artículo/post sobre la tesis de inversión en Colonia"
+    }
+  ],
+  "intermediarios_clave": [
+    {
+      "nombre": "Escritorio Rural Rosario / Colonia",
+      "zona": "Rosario - Colonia",
+      "especialidad": "Campos agrícolas-ganaderos y remates feria",
+      "tipo": "Inmobiliaria Rural / Rematador",
+      "propuesta": "Co-corretaje (comisión compartida formal)",
+      "contacto_sugerido": "Llamada o WhatsApp a titulares ofreciendo co-corretaje con títulos listos"
+    },
+    {
+      "nombre": "Inmobiliarias Rurales de Colonia Valdense y La Paz",
+      "zona": "Colonia Suiza / Valdense",
+      "especialidad": "Chacras y fracciones productivas en el este de Colonia",
+      "tipo": "Corredores Rurales",
+      "propuesta": "Presentar padrones 371 y 372 con opción de fraccionamiento",
+      "contacto_sugerido": "Envío de ficha PDF y coordinación de visita técnica"
+    },
+    {
+      "nombre": "Escritorios Rurales de Tarariras y Carmelo",
+      "zona": "Centro y Oeste de Colonia",
+      "especialidad": "Campos agrícolas de alto índice CONEAT",
+      "tipo": "Consignatarios de Ganado y Campos",
+      "propuesta": "Ofrecimiento a cartera de inversores agrícolas",
+      "contacto_sugerido": "Contacto vía WhatsApp con ficha técnica y fotos"
+    },
+    {
+      "nombre": "Asociación Rural de Rosario y Sociedad Fomento",
+      "zona": "Rosario, Tres Esquinas",
+      "especialidad": "Red de productores lecheros y agrícolas de la zona",
+      "tipo": "Gremial Rural Local",
+      "propuesta": "Cartelera de anuncios para socios y productores vecinos",
+      "contacto_sugerido": "Publicar aviso en boletín o cartelera de socios"
+    },
+    {
+      "nombre": "Cámara Inmobiliaria Rural de Uruguay (CIRU)",
+      "zona": "Nacional / Interior",
+      "especialidad": "Red nacional de inmobiliarias rurales socias",
+      "tipo": "Cámara Sectorial",
+      "propuesta": "Difusión entre corredores matriculados",
+      "contacto_sugerido": "Circular entre socios de Colonia"
+    }
+  ]
+}

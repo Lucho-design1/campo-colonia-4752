@@ -1,0 +1,8 @@
+file '/Users/lucianobenech/Downloads/Ganar dinero/campaigns/campo_colonia_4752/assets/fotos/foto_02.jpg'
+duration 8
+file '/Users/lucianobenech/Downloads/Ganar dinero/campaigns/campo_colonia_4752/assets/fotos/foto_03.jpg'
+duration 8
+file '/Users/lucianobenech/Downloads/Ganar dinero/campaigns/campo_colonia_4752/assets/fotos/foto_07.jpg'
+duration 8
+file '/Users/lucianobenech/Downloads/Ganar dinero/campaigns/campo_colonia_4752/assets/fotos/foto_02.jpg'
+duration 6

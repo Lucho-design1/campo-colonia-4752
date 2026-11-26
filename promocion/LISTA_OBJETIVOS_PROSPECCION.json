@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "entidad": "Escritorio Dutra Rural",
+    "tipo": "Rematadores y Consignatarios de Ganado y Campos",
+    "mercado": "Uruguay / Nacional",
+    "especialidad": "Campos agrícolas y ganaderos en el litoral sur",
+    "canal_contacto": "Web: dutra.com.uy / Teléfono y WhatsApp comercial",
+    "accion": "Proponer co-corretaje formal con ficha técnica y padrones 371 y 372",
+    "plantilla": "outreach.md (Inmobiliarias)"
+  },
+  {
+    "id": 2,
+    "entidad": "Zambrano & Cía - División Campos",
+    "tipo": "Consignatario y Operador Inmobiliario Rural Líder",
+    "mercado": "Uruguay / Argentina / Regional",
+    "especialidad": "Grandes y medianos establecimientos rurales con renta",
+    "canal_contacto": "Web: zambrano.com.uy / División Inmuebles Rurales",
+    "accion": "Presentar establecimiento con renta agrícola activa en Tres Esquinas",
+    "plantilla": "outreach.md (Inmobiliarias)"
+  },
+  {
+    "id": 3,
+    "entidad": "MegaAgro - Negocios Rurales",
+    "tipo": "Servicios agropecuarios e intermediación de campos",
+    "mercado": "Uruguay / Inversores Extranjeros",
+    "especialidad": "Campos de alta productividad CONEAT",
+    "canal_contacto": "Web: megaagro.com.uy",
+    "accion": "Ofrecer campo con índice CONEAT 97 y prioridad forestal 91%",
+    "plantilla": "outreach.md (Inmobiliarias)"
+  },
+  {
+    "id": 4,
+    "entidad": "Caldeyro Stajano Bienes Raíces Rurales",
+    "tipo": "Boutique inmobiliaria rural",
+    "mercado": "Uruguay / Argentina / Europa",
+    "especialidad": "Campos agrícolas, ganaderos y de inversión patrimonial en Colonia",
+    "canal_contacto": "Web: caldeyrostajano.com.uy",
+    "accion": "Presentar como activo refugio en dólares con rentabilidad asegurada",
+    "plantilla": "outreach.md (Inmobiliarias)"
+  },
+  {
+    "id": 5,
+    "entidad": "Inmobiliaria Rural Colonia Valdense / Rosario",
+    "tipo": "Corredores locales",
+    "mercado": "Colonia (Rosario, Valdense, La Paz, Tarariras)",
+    "especialidad": "Trato directo con productores linderos y lecheros de la zona",
+    "canal_contacto": "Contacto directo en la zona de influencia",
+    "accion": "Ofrecer a tamberos y agricultores de Tres Esquinas para ampliación",
+    "plantilla": "outreach.md (Productores Locales)"
+  },
+  {
+    "id": 6,
+    "entidad": "Agrositio Inmuebles Rurales",
+    "tipo": "Portal de agronegocios líder en Argentina",
+    "mercado": "Argentina (Buenos Aires, Córdoba, Santa Fe)",
+    "especialidad": "Inversores agropecuarios buscando colocación en Uruguay",
+    "canal_contacto": "agrositio.com.ar / Sección Inmobiliaria",
+    "accion": "Publicar aviso destacando Grado de Inversión y cero retenciones",
+    "plantilla": "ESTRATEGIA_INTERNACIONAL_INVERSORES.md (Argentina)"
+  },
+  {
+    "id": 7,
+    "entidad": "Chacras y Campos Rioplatenses",
+    "tipo": "Comunidad de inversores agropecuarios",
+    "mercado": "Argentina",
+    "especialidad": "Campos a menos de 1 hora de Buenos Aires (vía Colonia)",
+    "canal_contacto": "Publicación directa y difusión en grupos de productores",
+    "accion": "Destacar cercanía a puertos y libre transferencia de dólares",
+    "plantilla": "ESTRATEGIA_INTERNACIONAL_INVERSORES.md (Argentina)"
+  },
+  {
+    "id": 8,
+    "entidad": "Agrofy Brasil - Imóveis Rurais",
+    "tipo": "Marketplace agropecuario de Brasil",
+    "mercado": "Brasil (Rio Grande do Sul / Sul)",
+    "especialidad": "Produtores rurais buscando terras no Uruguai",
+    "canal_contacto": "agrofy.com.br",
+    "accion": "Listar propriedade com solos Brunosols e CONEAT 97 em português",
+    "plantilla": "ESTRATEGIA_INTERNACIONAL_INVERSORES.md (Brasil)"
+  },
+  {
+    "id": 9,
+    "entidad": "Câmara de Comércio Uruguai-Brasil (Porto Alegre)",
+    "tipo": "Câmara bilateral de comércio",
+    "mercado": "Brasil",
+    "especialidad": "Empresas e investidores gaúchos em agronegócio",
+    "canal_contacto": "camarabrasiluruguay.com.uy",
+    "accion": "Circular memorando de investimento agrícola em Colonia",
+    "plantilla": "ESTRATEGIA_INTERNACIONAL_INVERSORES.md (Brasil)"
+  },
+  {
+    "id": 10,
+    "entidad": "Global AgInvesting (GAI Network)",
+    "tipo": "Red mundial de inversores institucionales en tierras agrícolas",
+    "mercado": "Estados Unidos / Europa / Global",
+    "especialidad": "Fondos de pensiones, family offices y gestores de farmland",
+    "canal_contacto": "globalaginvesting.com",
+    "accion": "Presentación ejecutiva en inglés como activo agrícola con cash-flow",
+    "plantilla": "ESTRATEGIA_INTERNACIONAL_INVERSORES.md (English)"
+  },
+  {
+    "id": 11,
+    "entidad": "LandSearch Global Farmland Listings",
+    "tipo": "Directorio internacional de propiedades rurales",
+    "mercado": "Norteamérica",
+    "especialidad": "Compradores transfronterizos buscando Grado de Inversión",
+    "canal_contacto": "landsearch.com",
+    "accion": "Ficha completa en inglés con enlace a Netlify",
+    "plantilla": "textos_portales.md (Internacional)"
+  },
+  {
+    "id": 12,
+    "entidad": "Cámara de Comercio e Industria Uruguayo-Alemana (AHK)",
+    "tipo": "Cámara bilateral de comercio e inversión",
+    "mercado": "Alemania / Suiza / Austria",
+    "especialidad": "Inversores europeos buscando activos reales y sustentables",
+    "canal_contacto": "uruguay.ahk.de",
+    "accion": "Presentar dossier de inversión con énfasis en seguridad jurídica",
+    "plantilla": "ESTRATEGIA_INTERNACIONAL_INVERSORES.md (English/Español)"
+  }
+]

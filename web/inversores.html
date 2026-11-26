@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="hub_page_title">Centro de Análisis para Inversores | Campo Colonia</title>
+  <meta name="description" data-i18n-content="hub_meta" content="Calculadora de ROI, TIR y recuperación de inversión rural. Historia de tierra, ganado, soja y oro con fuentes oficiales. Campo de casi 116 ha en Colonia.">
+  <meta property="og:title" data-i18n-content="hub_page_title" content="Centro de Análisis para Inversores | Campo Colonia">
+  <meta property="og:description" data-i18n-content="hub_meta" content="Calculadora de ROI, TIR y recuperación de inversión rural. Historia de tierra, ganado, soja y oro con fuentes oficiales. Campo de casi 116 ha en Colonia.">
+  <meta property="og:image" content="img/foto_02.jpg"><meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/inversores.css">
+  <link rel="stylesheet" href="css/land-chart.css"><link rel="stylesheet" href="css/calculator.css"><link rel="stylesheet" href="css/markets.css">
+  <script src="js/site.js" defer></script><script src="js/calculator.js" defer></script><script src="js/markets.js" defer></script><script src="js/land-chart.js" defer></script><script src="js/assistant.js" defer></script>
+</head>
+<body class="investor-page">
+<a class="skip-link" href="#contenido" data-i18n="skip_main">Ir al contenido</a>
+  <header><div class="nav-container">
+    <a class="brand" href="index.html" data-language-link><span class="brand-mark" aria-hidden="true">C<span> / </span>C</span><span data-i18n="brand">Campo Colonia · Casi 116 ha</span></a>
+    <nav class="nav-links" aria-label="Navegación principal" data-i18n-aria-label="nav_label"><a href="index.html" data-language-link data-i18n="nav_home">Inicio</a>
+<a href="inversores.html" data-language-link data-i18n="nav_investors" aria-current="page">Inversión & Calculadora</a>
+<a href="fraccionamiento.html" data-language-link data-i18n="nav_subdivision">Fraccionamiento</a>
+<a href="eolico.html" data-language-link data-i18n="nav_eolic">Parque Eólico</a>
+<a data-i18n="nav_technology" href="tecnologia.html" data-language-link>Tecnología &amp; IA</a>
+<a href="index.html#contacto" data-language-link data-i18n="nav_contact">Contacto</a></nav>
+    <div class="lang-selector" role="group" aria-label="Idioma" data-i18n-aria-label="language_label">
+      <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true" onclick="setLanguage('es')">ES</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" onclick="setLanguage('en')">EN</button>
+      <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false" onclick="setLanguage('pt')">PT</button>
+      <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false" onclick="setLanguage('zh')">ZH</button>
+      <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false" onclick="setLanguage('ja')">JA</button>
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false" onclick="setLanguage('ko')">KO</button>
+    </div>
+  </div></header>
+<main id="contenido">
+  <section class="section hub-hero" aria-labelledby="hub-title">
+    <div class="hub-hero-copy"><span data-i18n="hub_eyebrow" class="eyebrow">INVESTOR HUB · COLONIA, URUGUAY</span><h1 data-i18n="hub_title" id="hub-title">Centro de Análisis para Inversores</h1><p data-i18n="hub_intro">Una mirada de largo plazo a la inversión rural. Datos históricos, dos motores de retorno y una calculadora para explorar tus propios escenarios.</p>
+      <div class="hub-section-links"><a class="btn btn-primary" href="#calculadora" data-i18n="hub_calculator_link">Simular mi inversión ↗</a><a href="#mercados" data-i18n="hub_markets_link">Explorar mercados</a><a href="#valor-tierra" data-i18n="hub_land_link">Historia de la tierra</a></div>
+    </div>
+    <aside class="hub-property"><img src="img/foto_01.jpg" alt="Pasturas campo Colonia" data-i18n-alt="gallery_alt_1" width="640" height="420"><div><small data-i18n="hub_property_label">LA PROPIEDAD DE REFERENCIA</small><strong data-i18n="spec_surface_val">Casi 116 Hectáreas</strong><p>Tres Esquinas · Colonia</p><a href="index.html" data-language-link data-i18n="hub_property_link">Conocer el campo →</a></div></aside>
+  </section>
+  <section class="section hub-dual" aria-labelledby="dual-title"><div class="hub-heading"><span data-i18n="hub_dual_eyebrow" class="eyebrow">LA LÓGICA DEL RETORNO</span><h2 data-i18n="hub_dual_title" id="dual-title">Una inversión. Dos motores.</h2></div>
+    <div class="hub-engines"><article><span class="engine-number" aria-hidden="true">01 /</span><h3 data-i18n="hub_income_title">Renta anual activa</h3><p data-i18n="hub_income_text">Ingresos por arrendamiento agrícola o lechero, o resultado operativo de explotación directa. En producción propia, usá el excedente después de costos operativos; el precio del ganado o la soja por sí solo no mide rentabilidad.</p></article><article><span class="engine-number" aria-hidden="true">02 /</span><h3 data-i18n="hub_capital_title">Apreciación del capital</h3><p data-i18n="hub_capital_text">El cambio en el valor de la tierra se materializa al vender. La serie DIEA permite observar ciclos en dólares; las tasas de 3% a 8% de la calculadora son supuestos editables, no una previsión oficial.</p></article></div><p data-i18n="hub_return_note" class="hub-note">Renta y plusvalía se suman en el retorno total, pero tienen flujos y plazos distintos. El contrato vigente, los costos y la superficie exacta deben verificarse para evaluar una operación real.</p>
+  </section>
+    <section id="calculadora" class="section calculator-section" data-calculator aria-labelledby="calculator-title">
+    <div class="section-header">
+      <span class="section-eyebrow" data-calculator-label="eyebrow">TU ESCENARIO, EN NÚMEROS</span>
+      <h2 id="calculator-title" data-calculator-label="title">Calculadora de retorno de inversión</h2>
+      <p data-calculator-label="intro">Combiná renta anual y apreciación de la tierra. Ajustá los supuestos y compará cómo evoluciona tu capital.</p>
+    </div>
+    <noscript><p data-calculator-label="noScript">Activá JavaScript para ajustar los supuestos y calcular el retorno.</p></noscript>
+    <div class="calculator-layout">
+      <fieldset class="calculator-controls">
+        <legend data-calculator-label="controls">Supuestos del escenario</legend>
+        <div class="calc-control">
+          <label for="calc-price" data-calculator-label="price">Precio de compra · USD</label>
+          <input id="calc-price" data-calc-input="price" type="number" min="1000" max="100000000" step="any" value="862500" inputmode="decimal" aria-describedby="calc-price-note calc-price-error">
+          <small id="calc-price-note" data-calculator-label="priceNote">Referencia comercial: USD 862.500 en total / USD 7.500 por ha orientativos.</small>
+        </div>
+        <p class="calc-error" id="calc-price-error" data-calc-error data-calculator-label="priceError" hidden>Ingresá un precio entre USD 1.000 y USD 100.000.000 para actualizar la proyección.</p>
+        <div class="calc-control">
+          <label for="calc-rent"><span data-calculator-label="rent">Renta anual estimada</span><output for="calc-rent" data-calc-rate="rentPercent">3,2%</output></label>
+          <input id="calc-rent" data-calc-input="rentPercent" type="range" min="2.5" max="5" step="0.1" value="3.2" aria-describedby="calc-rent-note">
+          <div class="calc-range-labels" aria-hidden="true"><span>2.5%</span><span>5%</span></div>
+          <small id="calc-rent-note" data-calculator-label="rentNote">Arrendamiento agrícola o lechero, o resultado productivo estimado. Porcentaje fijo del precio de compra.</small>
+        </div>
+        <div class="calc-control">
+          <label for="calc-appreciation"><span data-calculator-label="appreciation">Apreciación anual de la tierra</span><output for="calc-appreciation" data-calc-rate="appreciationPercent">6,0%</output></label>
+          <input id="calc-appreciation" data-calc-input="appreciationPercent" type="range" min="3" max="8" step="0.1" value="6" aria-describedby="calc-appreciation-note">
+          <div class="calc-range-labels" aria-hidden="true"><span>3%</span><span>8%</span></div>
+          <small id="calc-appreciation-note" data-calculator-label="appreciationNote">Hipótesis de crecimiento compuesto en dólares; ajustable entre 3% y 8%.</small>
+        </div>
+        <div class="calc-control">
+          <label for="calc-years" data-calculator-label="horizon">Horizonte de inversión</label>
+          <select id="calc-years" data-calc-input="years">
+            <option value="5" data-calculator-label="years5">5 años</option>
+            <option value="10" data-calculator-label="years10" selected>10 años</option>
+            <option value="15" data-calculator-label="years15">15 años</option>
+            <option value="20" data-calculator-label="years20">20 años</option>
+          </select>
+        </div>
+        <button class="calc-reset" type="button" data-calc-reset data-calculator-label="reset">Restablecer escenario</button>
+      </fieldset>
+      <div class="calc-results">
+        <h3 data-calculator-label="results">Tu proyección</h3>
+        <dl class="calc-result-grid">
+          <div class="calc-result-card"><dt data-calculator-label="cash">Rentas acumuladas</dt><dd data-calc-result="accumulatedRent">—</dd><small><span data-calculator-label="annual">Renta anual</span>: <span data-calc-result="annualRent">—</span></small></div>
+          <div class="calc-result-card"><dt data-calculator-label="land">Valor final del campo</dt><dd data-calc-result="landValue">—</dd></div>
+          <div class="calc-result-card calc-highlight"><dt data-calculator-label="gain">Ganancia total</dt><dd data-calc-result="gain">—</dd><small data-calculator-label="gainNote">Plusvalía + rentas; excluye el capital inicial.</small></div>
+          <div class="calc-result-card calc-highlight"><dt data-calculator-label="roi">Retorno total sobre la compra</dt><dd data-calc-result="roiPercent">—</dd></div>
+          <div class="calc-result-card"><dt data-calculator-label="irr">TIR anual estimada</dt><dd data-calc-result="irrPercent">—</dd><small data-calculator-label="irrNote">Rentas al cierre de cada año y venta del campo al final del horizonte.</small></div>
+          <div class="calc-result-card"><dt data-calculator-label="chartTotal">Campo + rentas acumuladas</dt><dd data-calc-result="totalValue">—</dd></div>
+        </dl>
+        <div class="calc-secondary-metrics">
+          <article><h4 data-calculator-label="payback">Recuperación simple por rentas</h4><strong data-calc-result="paybackYears">—</strong><p data-calculator-label="paybackNote">Compra ÷ renta anual. No incluye venta, plusvalía ni reinversión.</p><p class="calc-horizon-note" data-calc-horizon-note="paybackYears"></p></article>
+          <article><h4 data-calculator-label="doubling">Plazo estimado para duplicar</h4><strong data-calc-result="doublingYears">—</strong><p data-calculator-label="doublingNote">Cuando el valor del campo + rentas acumuladas alcanza 2 veces la compra. Requiere vender para realizar la plusvalía.</p><p class="calc-horizon-note" data-calc-horizon-note="doublingYears"></p></article>
+        </div>
+      </div>
+    </div>
+    <div class="calc-chart-panel">
+      <h3 data-calculator-label="chartTitle">Dos motores, una proyección</h3>
+      <div class="calc-chart-legend"><span data-calculator-label="chartLand">Valor del campo</span><span data-calculator-label="chartTotal">Campo + rentas acumuladas</span></div>
+      <div data-calc-chart></div>
+    </div>
+    <details class="calc-annual-details">
+      <summary data-calculator-label="tableSummary">Ver detalle anual y flujos</summary>
+      <div class="calc-table-scroll" tabindex="0">
+        <table>
+          <caption data-calculator-label="tableCaption">Flujos anuales hipotéticos en USD. El campo solo se vende al final del horizonte.</caption>
+          <thead><tr><th scope="col" data-calculator-label="year">Año</th><th scope="col" data-calculator-label="annualFlow">Renta cobrada</th><th scope="col" data-calculator-label="cumulative">Renta acumulada</th><th scope="col" data-calculator-label="landColumn">Valor del campo</th><th scope="col" data-calculator-label="totalColumn">Campo + rentas</th></tr></thead>
+          <tbody data-calc-rows></tbody>
+        </table>
+      </div>
+    </details>
+    <div class="calc-assumptions">
+      <h3 data-calculator-label="assumptions">Cómo leer este escenario</h3>
+      <p data-calculator-label="assumptionsText">Valores nominales en USD, sin financiación. La renta se calcula sobre el precio inicial, se cobra al final de cada año y no se reinvierte. La tierra se aprecia a una tasa constante. La TIR supone venta al valor proyectado en el último año. El plazo para duplicar usa esa misma hipótesis más allá del horizonte y expresa una aproximación con renta prorrateada.</p>
+      <p data-calculator-label="costs">No se deducen gastos de compra o venta, impuestos, mantenimiento, vacancia ni costos de explotación. Si se elige producción directa, ingresá la renta después de costos operativos. Los resultados son escenarios, no tasaciones ni retornos garantizados.</p>
+    </div>
+    <p class="calc-live-status" role="status" aria-live="polite" aria-atomic="true" data-calc-status></p>
+  </section>
+
+  <section id="mercados" class="section hub-markets" aria-labelledby="hub-markets-title"><div class="section-header"><span data-i18n="hub_markets_eyebrow" class="eyebrow">CONTEXTO, CON FUENTES</span><h2 data-i18n="hub_markets_title" id="hub-markets-title">Mercados que rodean a la tierra</h2><p data-i18n="hub_markets_intro">Ganado uruguayo, soja internacional, rendimiento agrícola de Colonia y oro como referencia patrimonial. Series históricas con unidades y períodos propios; no son cotizaciones en tiempo real ni ingresos del campo.</p></div><div id="market-charts"></div><noscript><p data-i18n="hub_noscript">Activá JavaScript para usar la calculadora y las gráficas de commodities. La tabla histórica de la tierra y sus fuentes siguen disponibles más abajo.</p></noscript></section>
+  <section class="section hub-land" aria-label="Historia de la tierra" data-i18n-aria-label="hub_land_link">      <article id="valor-tierra" class="market-panel" aria-labelledby="market-title">
+        <h3 id="market-title" data-i18n="market_title">25 años de evolución del valor de la tierra</h3>
+        <div id="land-chart-tabs" class="chart-tabs" role="tablist" aria-label="Vistas del valor de la tierra" data-i18n-aria-label="intl_tabs_label" hidden>
+          <button id="land-tab-history" type="button" class="chart-tab" role="tab" aria-selected="true" aria-controls="land-panel-history" data-chart-tab="land-panel-history"><span aria-hidden="true">📈 </span><span data-i18n="intl_tab_history">Evolución Histórica DIEA (2000–2025)</span></button>
+          <button id="land-tab-international" type="button" class="chart-tab" role="tab" aria-selected="false" aria-controls="land-panel-international" tabindex="-1" data-chart-tab="land-panel-international"><span aria-hidden="true">🌍 </span><span data-i18n="intl_tab_international">Comparativa Internacional de Tierra Productiva</span></button>
+        </div>
+        <div id="land-panel-history" class="land-chart-panel" role="tabpanel" aria-labelledby="land-tab-history" tabindex="0">
+        <p data-i18n="hub_land_note" class="land-cagr-note">La tasa compuesta depende del período: con los hitos DIEA mostrados, Uruguay pasó de USD 448/ha en 2000 a USD 4.178/ha en 2025 (9,34% anual compuesto); entre 2015 y 2025 fue 1,55%. Una referencia de 6–8% requiere definir el período y no equivale a una renta anual garantizada.</p>
+        <p data-i18n="market_intro">Dos series oficiales, una perspectiva: compará la evolución de Colonia y el promedio nacional entre 2000 y 2025, con sus avances y retrocesos.</p>
+        <figure class="land-history">
+          <figcaption data-i18n="market_series_label">Colonia y Uruguay · precio de compraventa rural en USD/ha</figcaption>
+          <div class="chart-legend" aria-hidden="true">
+            <span class="legend-colonia" data-i18n="chart_colonia">Colonia</span>
+            <span class="legend-national" data-i18n="chart_national">Uruguay · promedio nacional</span>
+            <span class="legend-offer" data-i18n="chart_offer">Este campo · USD 7.500/ha</span>
+          </div>
+          <div id="land-price-chart"></div>
+          <p id="land-price-readout" class="chart-readout" role="status" aria-live="polite" aria-atomic="true">2025 · Uruguay: USD 4.178/ha · Colonia: USD 9.707/ha</p>
+          <div class="chart-controls" role="group" aria-label="Elegir un año de la gráfica" data-i18n-aria-label="chart_years">
+            <button type="button" class="chart-year" data-year="2000" aria-pressed="false">2000</button>
+            <button type="button" class="chart-year" data-year="2005" aria-pressed="false">2005</button>
+            <button type="button" class="chart-year" data-year="2010" aria-pressed="false">2010</button>
+            <button type="button" class="chart-year" data-year="2015" aria-pressed="false">2015</button>
+            <button type="button" class="chart-year" data-year="2020" aria-pressed="false">2020</button>
+            <button type="button" class="chart-year" data-year="2025" aria-pressed="true">2025</button>
+          </div>
+          <p class="chart-hint" data-i18n="chart_hint">Pasá el cursor por la gráfica o elegí un año para comparar los valores.</p>
+          <noscript><p>La tabla de datos y las fuentes están disponibles a continuación. / Data and sources are available below. / Dados e fontes disponíveis abaixo.</p></noscript>
+        </figure>
+        <script type="application/json" id="land-price-data">[{"year": 2000, "national": 448, "colonia": 599}, {"year": 2005, "national": 725, "colonia": 1170}, {"year": 2010, "national": 2633, "colonia": 4294}, {"year": 2015, "national": 3584, "colonia": 7047}, {"year": 2020, "national": 3295, "colonia": 5291}, {"year": 2025, "national": 4178, "colonia": 9707}]</script>
+        <aside class="market-offer">
+          <div><span data-i18n="market_offer_label">Este campo · Tres Esquinas · Casi 116 ha</span><strong>USD 7.500/ha</strong><span class="offer-gap" data-i18n="market_offer_gap">22,7% por debajo de la media de Colonia en 2025</span></div>
+          <p data-i18n="market_offer_text">USD 7.500/ha como referencia orientativa: una oferta competitiva frente a los USD 9.707/ha de Colonia. CONEAT promedio 97, agua permanente del Arroyo Colla y cuádruple aptitud productiva. Precio total: USD 862.500; el valor unitario definitivo se determina sobre la superficie exacta de los planos.</p>
+        </aside>
+        <p class="market-comparison-note" data-i18n="market_comparison_note">La media departamental reúne predios de distintas características y CONEAT; no es una tasación ni una muestra de campos CONEAT 97.</p>
+        <details class="technical-details">
+          <summary data-i18n="market_details">Consultar metodología, datos y fuentes</summary>
+          <div class="details-body">
+        <div class="market-details">
+          <div>
+            <h4 data-i18n="market_colonia_title">Colonia: el mayor promedio departamental de 2025</h4>
+            <p data-i18n="market_colonia_text">DIEA registró USD 9.707/ha como promedio departamental de Colonia en 2025. Es una referencia de operaciones realizadas, no una tasación de este campo. CONEAT, ubicación, escala y mejoras influyen en el valor de cada predio.</p>
+          </div>
+          <div>
+            <h4 data-i18n="market_outlook_title">Perspectiva de largo plazo</h4>
+            <p data-i18n="market_outlook_text">La demanda de seguridad alimentaria, la inversión agrícola y forestal y la escasez global de suelos agrícolas de calidad pueden sostener un escenario de apreciación. La tierra productiva puede diversificar patrimonio y ofrecer resiliencia frente a la inflación global.</p>
+            <p data-i18n="market_currency_text">El USD es la moneda de referencia del mercado y facilita comparar valores internacionales. Esa referencia no asegura poder adquisitivo, liquidez ni valorización futura.</p>
+          </div>
+        </div>
+
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Valores de la gráfica · USD/ha" data-i18n-aria-label="market_table_caption">
+              <table class="market-data-table">
+                <caption data-i18n="market_table_caption">Valores de la gráfica · USD/ha</caption>
+                <thead><tr><th scope="col" data-i18n="market_table_year">Año</th><th scope="col" data-i18n="market_table_national">Uruguay · DIEA</th><th scope="col" data-i18n="market_table_colonia">Colonia</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">2000</th><td>448</td><td>599</td></tr>
+                  <tr><th scope="row">2005</th><td>725</td><td>1 170</td></tr>
+                  <tr><th scope="row">2010</th><td>2 633</td><td>4 294</td></tr>
+                  <tr><th scope="row">2015</th><td>3 584</td><td>7 047</td></tr>
+                  <tr><th scope="row">2020</th><td>3 295</td><td>5 291</td></tr>
+                  <tr><th scope="row">2025</th><td>4 178</td><td>9 707</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="section-note" data-i18n="market_methodology">Fuente: DIEA/MGAP. Precios medios anuales de compraventas rurales registradas de 10 ha o más, en USD corrientes por hectárea. Hitos seleccionados de 2000 a 2025; las líneas unen observaciones, no muestran todos los años ni constituyen proyecciones. La oferta actual de USD 7.500/ha se presenta como referencia horizontal, no como precio histórico del campo.</p>
+            <div class="source-links">
+              <a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/sites/ministerio-ganaderia-agricultura-pesca/files/2020-02/el_precio_de_la_tierra_en_el_uruguay_ene_2000_-_jun_2006.pdf#page=25" target="_blank" rel="noopener noreferrer" data-i18n="market_sources_early">DIEA · 2000 y 2005 · cuadro 6, pág. 25</a>
+              <a href="https://descargas.mgap.gub.uy/DIEA/Documentos%20compartidos/Anuario2011/DIEA-Anuario-2011-web.pdf#page=185" target="_blank" rel="noopener noreferrer" data-i18n="market_sources_2010">DIEA · 2010 · cuadro 14, pág. 185</a>
+              <a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/sites/ministerio-ganaderia-agricultura-pesca/files/documentos/publicaciones/tierras_de_uso_agropecuario_informe_2016_-_2013_a_2015_vweb.pdf#page=12" target="_blank" rel="noopener noreferrer" data-i18n="market_sources_2015">DIEA · 2015 · cuadro 7, pág. 12</a>
+              <a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/noticias/oficina-estadisticas-agropecuarias-diea-presenta-resultados-operaciones" target="_blank" rel="noopener noreferrer" data-i18n="market_sources_2020">DIEA · Resultados de 2020</a>
+              <a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/noticias/diea-presenta-resultados-operaciones-compraventa-ano-2025" target="_blank" rel="noopener noreferrer" data-i18n="market_source">DIEA · Resultados de 2025</a>
+            </div>
+          </div>
+        </details>
+        </div>
+        <div id="land-panel-international" class="land-chart-panel intl-panel" role="tabpanel" aria-labelledby="land-tab-international" tabindex="0">
+          <span data-i18n="intl_eyebrow" class="eyebrow">TIERRA PRODUCTIVA · PERSPECTIVA GLOBAL</span>
+          <h4 data-i18n="intl_title" class="intl-title">Colonia, en el mapa de la tierra productiva.</h4>
+          <p data-i18n="intl_intro">Explorá seis referencias en USD por hectárea: mercados agrícolas de alto valor, los promedios oficiales de Uruguay y una oportunidad de casi 116 hectáreas en Tres Esquinas.</p>
+          <p data-i18n="intl_benchmark_note" class="intl-context-note">EE.UU., Australia y Argentina son referencias ilustrativas de segmentos agrícolas prime seleccionadas para esta comparación; no son promedios oficiales homogéneos ni tasaciones. Colonia y Uruguay corresponden a compraventas DIEA 2025. Consultá las diferencias de período, moneda y alcance en la metodología.</p>
+          <figure class="intl-figure">
+            <figcaption data-i18n="intl_chart_caption">Seis referencias · USD/ha · barras con una misma escala</figcaption>
+            <p data-i18n="intl_hint" class="chart-hint" id="intl-hint">Elegí una región para consultar sus métricas. Usá Tab o las flechas y Enter; Inicio y Fin recorren los extremos.</p>
+            <div class="intl-bars" role="group" aria-label="Seis referencias · USD/ha · barras con una misma escala" data-i18n-aria-label="intl_chart_caption">
+              <button type="button" class="intl-bar" data-intl-region="us" data-price="29500" aria-pressed="false" aria-describedby="intl-hint">
+                <span class="intl-bar-heading"><span class="intl-region"><span aria-hidden="true">🇺🇸 </span><strong data-i18n="intl_us">EE.UU. · Corn Belt</strong> <span data-i18n="intl_us_zone" class="intl-zone">Iowa / Illinois · agricultura prime</span></span> <strong class="intl-value" data-intl-value="29500">USD 29.500/ha</strong></span>
+                <span class="intl-bar-track" aria-hidden="true"><span class="intl-bar-fill" style="--intl-width: 100.0000%"></span></span>
+                <span class="intl-bar-metrics"><span data-i18n="intl_grade_us" class="intl-badge intl-rating">S&amp;P AA+ · Grado inversor</span> <span data-i18n="intl_tax_zero" class="intl-badge intl-tax">0% · retención general de granos¹</span> <span class="intl-delta"><span data-i18n="intl_difference">Diferencia del campo:</span> <strong data-intl-discount="29500">−74,6%</strong></span></span>
+              </button>
+              <button type="button" class="intl-bar" data-intl-region="au" data-price="18500" aria-pressed="false" aria-describedby="intl-hint">
+                <span class="intl-bar-heading"><span class="intl-region"><span aria-hidden="true">🇦🇺 </span><strong data-i18n="intl_au">Australia · Riverina &amp; Western Districts</strong> <span data-i18n="intl_au_zone" class="intl-zone">Nueva Gales del Sur / Victoria · agricultura prime</span></span> <strong class="intl-value" data-intl-value="18500">USD 18.500/ha</strong></span>
+                <span class="intl-bar-track" aria-hidden="true"><span class="intl-bar-fill" style="--intl-width: 62.7119%"></span></span>
+                <span class="intl-bar-metrics"><span data-i18n="intl_grade_au" class="intl-badge intl-rating">S&amp;P AAA · Grado inversor</span> <span data-i18n="intl_tax_zero" class="intl-badge intl-tax">0% · retención general de granos¹</span> <span class="intl-delta"><span data-i18n="intl_difference">Diferencia del campo:</span> <strong data-intl-discount="18500">−59,5%</strong></span></span>
+              </button>
+              <button type="button" class="intl-bar" data-intl-region="ar" data-price="14000" aria-pressed="false" aria-describedby="intl-hint">
+                <span class="intl-bar-heading"><span class="intl-region"><span aria-hidden="true">🇦🇷 </span><strong data-i18n="intl_ar">Argentina · Pampa Húmeda / Zona Núcleo</strong> <span data-i18n="intl_ar_zone" class="intl-zone">Pergamino / Venado Tuerto · agricultura de alto potencial</span></span> <strong class="intl-value" data-intl-value="14000">USD 14.000/ha</strong></span>
+                <span class="intl-bar-track" aria-hidden="true"><span class="intl-bar-fill" style="--intl-width: 47.4576%"></span></span>
+                <span class="intl-bar-metrics"><span data-i18n="intl_grade_ar" class="intl-badge intl-rating">S&amp;P B− · Alto riesgo soberano</span> <span data-i18n="intl_tax_ar" class="intl-badge intl-tax">Soja: 24% · 33% histórico²</span> <span class="intl-delta"><span data-i18n="intl_difference">Diferencia del campo:</span> <strong data-intl-discount="14000">−46,4%</strong></span></span>
+              </button>
+              <button type="button" class="intl-bar" data-intl-region="colonia" data-price="9707" aria-pressed="false" aria-describedby="intl-hint">
+                <span class="intl-bar-heading"><span class="intl-region"><span aria-hidden="true">🇺🇾 </span><strong data-i18n="intl_colonia">Colonia, Uruguay · promedio departamental</strong> <span data-i18n="intl_colonia_zone" class="intl-zone">DIEA 2025 · compraventas rurales registradas</span></span> <strong class="intl-value" data-intl-value="9707">USD 9.707/ha</strong></span>
+                <span class="intl-bar-track" aria-hidden="true"><span class="intl-bar-fill" style="--intl-width: 32.9051%"></span></span>
+                <span class="intl-bar-metrics"><span data-i18n="intl_grade_uy" class="intl-badge intl-rating">S&amp;P BBB+ · Grado inversor</span> <span data-i18n="intl_tax_zero" class="intl-badge intl-tax">0% · retención general de granos¹</span> <span class="intl-delta"><span data-i18n="intl_difference">Diferencia del campo:</span> <strong data-intl-discount="9707">−22,7%</strong></span></span>
+              </button>
+              <button type="button" class="intl-bar intl-bar-featured" data-intl-region="property" data-price="7500" aria-pressed="true" aria-describedby="intl-hint">
+                <span data-i18n="intl_featured" class="intl-featured-label">LA OPORTUNIDAD EN COLONIA</span>
+                <span class="intl-bar-heading"><span class="intl-region"><span aria-hidden="true">⭐ </span><strong data-i18n="intl_property">Este campo · Tres Esquinas, Colonia</strong> <span data-i18n="intl_property_zone" class="intl-zone">Casi 116 hectáreas · 115 ha y fracción</span></span> <strong class="intl-value" data-intl-value="7500">USD 7.500/ha</strong></span>
+                <span class="intl-bar-track" aria-hidden="true"><span class="intl-bar-fill" style="--intl-width: 25.4237%"></span></span>
+                <span class="intl-bar-metrics"><span data-i18n="intl_grade_uy" class="intl-badge intl-rating">S&amp;P BBB+ · Grado inversor</span> <span data-i18n="intl_tax_zero" class="intl-badge intl-tax">0% · retención general de granos¹</span> <span class="intl-delta"><span data-i18n="intl_base">Base de comparación</span></span></span>
+              </button>
+              <button type="button" class="intl-bar" data-intl-region="uruguay" data-price="4178" aria-pressed="false" aria-describedby="intl-hint">
+                <span class="intl-bar-heading"><span class="intl-region"><span aria-hidden="true">🇺🇾 </span><strong data-i18n="intl_uruguay">Uruguay · promedio nacional</strong> <span data-i18n="intl_uruguay_zone" class="intl-zone">DIEA 2025 · conjunto de usos rurales</span></span> <strong class="intl-value" data-intl-value="4178">USD 4.178/ha</strong></span>
+                <span class="intl-bar-track" aria-hidden="true"><span class="intl-bar-fill" style="--intl-width: 14.1627%"></span></span>
+                <span class="intl-bar-metrics"><span data-i18n="intl_grade_uy" class="intl-badge intl-rating">S&amp;P BBB+ · Grado inversor</span> <span data-i18n="intl_tax_zero" class="intl-badge intl-tax">0% · retención general de granos¹</span> <span class="intl-delta"><span data-i18n="intl_difference">Diferencia del campo:</span> <strong data-intl-discount="4178">+79,5%</strong></span></span>
+              </button>
+            </div>
+            <p id="intl-price-readout" class="intl-readout" role="status" aria-live="polite" aria-atomic="true"><strong data-i18n="intl_selected">Referencia seleccionada</strong> <span id="intl-price-detail">Este campo · USD 7.500/ha</span></p>
+          </figure>
+          <p data-i18n="intl_delta_note" class="chart-hint">Diferencia = (7.500 / referencia − 1) × 100. Un signo negativo indica un precio menor; Uruguay nacional muestra una prima, no un descuento. Las diferencias de precio no equivalen a ganancias esperadas.</p>
+          <div class="table-scroll intl-table-scroll" tabindex="0" role="region" aria-label="Comparativa detallada · precios, instituciones y perfil productivo" data-i18n-aria-label="intl_table_caption">
+            <table class="intl-table">
+              <caption data-i18n="intl_table_caption">Comparativa detallada · precios, instituciones y perfil productivo</caption>
+              <thead><tr><th data-i18n="intl_th_region" scope="col">Mercado / referencia</th><th data-i18n="intl_th_value" scope="col">Valor · USD/ha</th><th data-i18n="intl_th_delta" scope="col">Diferencia del campo</th><th data-i18n="intl_th_rating" scope="col">Deuda soberana · S&amp;P</th><th data-i18n="intl_th_tax" scope="col">Derechos de exportación de granos¹ ²</th><th data-i18n="intl_th_agronomy" scope="col">Perfil agronómico / usos</th><th data-i18n="intl_th_basis" scope="col">Tipo de dato / período</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span aria-hidden="true">🇺🇸 </span><span data-i18n="intl_us">EE.UU. · Corn Belt</span></th><td data-intl-value="29500">USD 29.500/ha</td><td data-intl-discount="29500">−74,6%</td><td><span data-i18n="intl_grade_us">S&amp;P AA+ · Grado inversor</span></td><td><span data-i18n="intl_tax_zero">0% · retención general de granos¹</span></td><td><span data-i18n="intl_agro_us">Maíz y soja · agricultura mecanizada de alta productividad</span></td><td><span data-i18n="intl_basis_prime">Escenario prime ilustrativo · sin año estadístico común</span></td></tr>
+                <tr><th scope="row"><span aria-hidden="true">🇦🇺 </span><span data-i18n="intl_au">Australia · Riverina &amp; Western Districts</span></th><td data-intl-value="18500">USD 18.500/ha</td><td data-intl-discount="18500">−59,5%</td><td><span data-i18n="intl_grade_au">S&amp;P AAA · Grado inversor</span></td><td><span data-i18n="intl_tax_zero">0% · retención general de granos¹</span></td><td><span data-i18n="intl_agro_au">Agricultura mixta y ganadería; aptitud e irrigación variables por distrito</span></td><td><span data-i18n="intl_basis_prime">Escenario prime ilustrativo · sin año estadístico común</span></td></tr>
+                <tr><th scope="row"><span aria-hidden="true">🇦🇷 </span><span data-i18n="intl_ar">Argentina · Pampa Húmeda / Zona Núcleo</span></th><td data-intl-value="14000">USD 14.000/ha</td><td data-intl-discount="14000">−46,4%</td><td><span data-i18n="intl_grade_ar">S&amp;P B− · Alto riesgo soberano</span></td><td><span data-i18n="intl_tax_ar">Soja: 24% · 33% histórico²</span></td><td><span data-i18n="intl_agro_ar">Maíz, soja y trigo · suelos de la Pampa Húmeda</span></td><td><span data-i18n="intl_basis_prime">Escenario prime ilustrativo · sin año estadístico común</span></td></tr>
+                <tr><th scope="row"><span aria-hidden="true">🇺🇾 </span><span data-i18n="intl_colonia">Colonia, Uruguay · promedio departamental</span></th><td data-intl-value="9707">USD 9.707/ha</td><td data-intl-discount="9707">−22,7%</td><td><span data-i18n="intl_grade_uy">S&amp;P BBB+ · Grado inversor</span></td><td><span data-i18n="intl_tax_zero">0% · retención general de granos¹</span></td><td><span data-i18n="intl_agro_colonia">Predios agrícolas, ganaderos, lecheros y otros usos; calidad y mejoras diversas</span></td><td><span data-i18n="intl_basis_diea">Media de compraventas registradas · 2025 · DIEA</span></td></tr>
+                <tr class="intl-table-featured"><th scope="row"><span aria-hidden="true">⭐ </span><span data-i18n="intl_property">Este campo · Tres Esquinas, Colonia</span></th><td data-intl-value="7500">USD 7.500/ha</td><td><span data-i18n="intl_base">Base de comparación</span></td><td><span data-i18n="intl_grade_uy">S&amp;P BBB+ · Grado inversor</span></td><td><span data-i18n="intl_tax_zero">0% · retención general de granos¹</span></td><td><span data-i18n="intl_agro_property">Agrícola, ganadera, lechera y forestal · CONEAT 97 · 91% de prioridad forestal · Arroyo Colla</span></td><td><span data-i18n="intl_basis_property">Oferta orientativa · USD 862.500 total; unitario sujeto a superficie exacta</span></td></tr>
+                <tr><th scope="row"><span aria-hidden="true">🇺🇾 </span><span data-i18n="intl_uruguay">Uruguay · promedio nacional</span></th><td data-intl-value="4178">USD 4.178/ha</td><td data-intl-discount="4178">+79,5%</td><td><span data-i18n="intl_grade_uy">S&amp;P BBB+ · Grado inversor</span></td><td><span data-i18n="intl_tax_zero">0% · retención general de granos¹</span></td><td><span data-i18n="intl_agro_uruguay">Mezcla nacional de suelos, escalas y usos rurales</span></td><td><span data-i18n="intl_basis_diea">Media de compraventas registradas · 2025 · DIEA</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <details class="technical-details intl-methodology" open>
+            <summary data-i18n="intl_method_title">Metodología y fuentes de la comparación</summary>
+            <div class="details-body" id="intl-methodology">
+              <p data-i18n="intl_method_scope">Las seis cifras comparan niveles de precio, con fuentes y alcances diferentes. Los USD 29.500, 18.500 y 14.000/ha son supuestos de referencia para segmentos prime, no cifras publicadas por USDA, ABARES o Rural Bank para esas regiones. No se presume equivalencia de suelos, rendimientos, agua, mejoras, tamaño o liquidez con este campo.</p>
+              <p data-i18n="intl_method_us">USDA NASS 2025 informa tierra de cultivo media de Iowa a USD 10.300/acre y de Illinois a USD 9.850/acre: aproximadamente USD 25.452 y 24.340/ha. Conversión: 1 acre = 0,40468564224 ha. El escenario de USD 29.500/ha representa un segmento prime ilustrativo, superior a esas medias estatales.</p>
+              <p data-i18n="intl_method_au">Rural Bank / Bendigo Bank, informe 2025 sobre ventas de 2024, informa medianas de AUD 9.704/ha para Riverina Murray y AUD 18.403/ha para South West de Victoria. Son dólares australianos, no USD: no se convierten ni se atribuye a ese informe el escenario de USD 18.500/ha. ABARES aporta contexto sectorial, no una tasación de estas regiones.</p>
+              <p data-i18n="intl_method_ar">CAIR cita un rango de USD 13.500–15.000/ha para Zona Núcleo en un artículo de 2022. USD 14.000/ha se usa como referencia ilustrativa dentro de ese rango histórico, no como promedio vigente. Colonia y Uruguay usan medias oficiales DIEA 2025 de USD 9.707 y 4.178/ha; la oferta del campo es orientativa y su unitario depende de los planos.</p>
+              <p data-i18n="intl_method_risk">Calificaciones de deuda soberana en moneda extranjera de S&amp;P: EE.UU. AA+, Australia AAA, Uruguay BBB+ y Argentina B−, según las fuentes enlazadas consultadas el 1 de noviembre de 2026. Son una medida de riesgo crediticio soberano: no certifican el título de propiedad ni garantizan liquidez o rentabilidad del inmueble.</p>
+              <p data-i18n="intl_method_tax">¹ El 0% describe la retención general sobre exportaciones de granos en Uruguay, EE.UU. y Australia; no significa ausencia de impuestos o costos. Australia aplica gravámenes sectoriales a granos. ² En Argentina, 33% es una tasa histórica de soja: el Decreto 877/2025 fijó 24% para poroto de soja y 22,5% para subproductos; otros cultivos tienen tasas distintas. Las tasas deben revisarse al estructurar una operación.</p>
+              <div class="source-links">
+                <a data-i18n="intl_source_usda" href="https://www.nass.usda.gov/Publications/Todays_Reports/reports/land0825.pdf#page=10" target="_blank" rel="noopener noreferrer">USDA NASS · Land Values 2025 · USD/acre</a>
+                <a data-i18n="intl_source_rural" href="https://www.bendigobank.com.au/siteassets/business/industries/agribusiness/agriculture-insights/_reports/2025-farmland-values-report.pdf" target="_blank" rel="noopener noreferrer">Rural Bank / Bendigo · Australian Farmland Values 2025 · AUD/ha</a>
+                <a data-i18n="intl_source_abares" href="https://www.agriculture.gov.au/abares/data/farmland-price-indicator" target="_blank" rel="noopener noreferrer">ABARES · Contexto agrícola australiano</a>
+                <a data-i18n="intl_source_cair" href="https://caircampos.org/por-que-en-argentina-los-campos-valen-la-mitad-que-en-estados-unidos/" target="_blank" rel="noopener noreferrer">CAIR · Zona Núcleo · referencia histórica 2022</a>
+                <a data-i18n="intl_source_diea" href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/comunicacion/noticias/diea-presenta-resultados-operaciones-compraventa-ano-2025" target="_blank" rel="noopener noreferrer">DIEA / MGAP · Compraventas 2025</a>
+                <a data-i18n="intl_source_ratings" href="https://www.cnb.cz/en/about_cnb/international-relations/rating-agencies/index.html" target="_blank" rel="noopener noreferrer">Banco Nacional Checo · Calificaciones soberanas</a>
+                <a data-i18n="intl_source_uy_rating" href="https://deuda.mef.gub.uy/6475/14/areas/calificacion-crediticia.html" target="_blank" rel="noopener noreferrer">MEF Uruguay · Calificación crediticia</a>
+                <a data-i18n="intl_source_ar_rating" href="https://www.argentina.gob.ar/economia/finanzas/relacion-con-inversores/calificaciones-crediticias" target="_blank" rel="noopener noreferrer">Argentina · Calificaciones crediticias</a>
+                <a data-i18n="intl_source_ar_tax" href="https://www.argentina.gob.ar/node/487353" target="_blank" rel="noopener noreferrer">Argentina · Decreto 877/2025 · Exportaciones</a>
+                <a data-i18n="intl_source_au_levy" href="https://www.agriculture.gov.au/agriculture-land/farm-food-drought/levies/rates/grain" target="_blank" rel="noopener noreferrer">Australia · Gravámenes sectoriales de granos</a>
+                <a data-i18n="intl_source_us_tax" href="https://www.archives.gov/founding-docs/constitution-transcript" target="_blank" rel="noopener noreferrer">EE.UU. · Constitución · Cláusula de exportaciones</a>
+                <a data-i18n="intl_source_uy_tax" href="https://www.uruguayxxi.gub.uy/es/quiero-exportar/informacion-comercial/" target="_blank" rel="noopener noreferrer">Uruguay XXI · Marco de comercio exterior</a>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article></section>
+
+  <section id="zonas-francas" class="section freezone-section" aria-labelledby="freezone-title">
+    <div class="section-header"><span data-i18n="fz_eyebrow" class="eyebrow">MARCO DE DESARROLLO · COLONIA</span><h2 data-i18n="fz_title" id="freezone-title">Zonas francas: un marco para un posible proyecto de inversión</h2><p data-i18n="fz_intro">La Ley 15.921, modificada por la Ley 19.566, permite que desarrolladores privados soliciten al Poder Ejecutivo la autorización para explotar una nueva zona franca privada, por intermedio del Ministerio de Economía y Finanzas (MEF / Dirección Nacional de Zonas Francas).</p></div>
+    <div class="freezone-project-grid"><article><h3 data-i18n="fz_application_title">Una solicitud respaldada por un proyecto de inversión</h3><p data-i18n="fz_application_text">El artículo 10 exige un proyecto de inversión que demuestre su viabilidad económica y los beneficios para el país. Un grupo inversor podría promover la solicitud, sujeta a requisitos técnicos, de inversión y empleo, permisos aplicables y evaluación estatal. La autorización es onerosa: prevé un pago o canon periódico acordado con el Estado.</p></article><article><h3 data-i18n="fz_land_title">Casi 116 hectáreas como punto de partida</h3><p data-i18n="fz_land_text">El predio de Paraje Tres Esquinas suma 115 hectáreas y fracciones, casi 116 hectáreas, con relieve suavemente ondulado y agua permanente del Arroyo Colla. Su territorio continuo ofrece una base para estudiar un proyecto; la aptitud topográfica, la disponibilidad de agua industrial, la infraestructura y los usos admitidos requieren estudios específicos.</p></article></div>
+    <p data-i18n="fz_scope" class="freezone-scope">Es una oportunidad de evaluación y eventual presentación de una propuesta. No hay declaración ni autorización de zona franca acreditada para el predio. La compra, la superficie y la cercanía a otras zonas no garantizan aprobación, exoneraciones fiscales ni rendimientos futuros.</p>
+    <h3 data-i18n="fz_ecosystem_title">Cercanía regional con tres zonas francas consolidadas</h3>
+    <div class="freezone-region-grid"><article><h4 data-i18n="fz_colonia_title">Zona Franca de Colonia</h4><p data-i18n="fz_colonia_text">En Colonia del Sacramento, un enclave de trayectoria industrial, comercial y logística vinculado al comercio internacional.</p></article><article><h4 data-i18n="fz_helvecia_title">Zona Franca Colonia Suiza · Nueva Helvecia</h4><p data-i18n="fz_helvecia_text">Situada en Nueva Helvecia, con actividades industriales, comerciales y de servicios y conexión con rutas nacionales y puertos de la región. Su denominación oficial es Zona Franca Colonia Suiza.</p></article><article><h4 data-i18n="fz_mdp_title">Zona Franca Punta Pereira · Montes del Plata</h4><p data-i18n="fz_mdp_text">Próximo a Conchillas, el complejo de celulosa y energía de Montes del Plata combina industria forestal y una terminal portuaria sobre el Río de la Plata.</p></article></div>
+    <p data-i18n="fz_ecosystem_note">Estos enclaves aportan contexto regional para estudiar logística, servicios aduaneros y talento especializado. La cercanía no acredita convenios, acceso a sus infraestructuras ni extensión de su régimen al campo; los recorridos y las distancias deben evaluarse para cada proyecto.</p>
+    <div class="source-links"><a data-i18n="fz_source_law" href="https://www.impo.com.uy/bases/leyes/15921-1987/10" target="_blank" rel="noopener noreferrer">IMPO · Ley 15.921 · Artículo 10</a><a data-i18n="fz_source_amendment" href="https://www.impo.com.uy/bases/leyes/19566-2017" target="_blank" rel="noopener noreferrer">IMPO · Ley modificativa 19.566</a><a data-i18n="fz_source_process" href="https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/requisitos-para-explotacion-zona-franca-privada" target="_blank" rel="noopener noreferrer">MEF · Requisitos para una zona franca privada</a><a data-i18n="fz_source_colonia" href="https://www.gub.uy/ministerio-economia-finanzas/zonas-francas/grupo-continental-zona-franca-SA" target="_blank" rel="noopener noreferrer">MEF · Zona Franca de Colonia</a><a data-i18n="fz_source_helvecia" href="https://www.gub.uy/ministerio-economia-finanzas/zonas-francas/zona-franca-colonia-suiza" target="_blank" rel="noopener noreferrer">MEF · Zona Franca Colonia Suiza</a><a data-i18n="fz_source_mdp" href="https://www.impo.com.uy/bases/resoluciones/716-2014/1" target="_blank" rel="noopener noreferrer">IMPO · Terminal portuaria Punta Pereira</a></div>
+  </section>
+  <section class="section hub-next"><div><h2 data-i18n="hub_next_title">La próxima conversación, sobre el campo.</h2><p data-i18n="hub_next_text">Pedí el contrato de arrendamiento, la documentación y una visita para contrastar los supuestos de tu escenario.</p></div><a class="btn btn-primary" href="index.html#contacto" data-language-link data-i18n="report_contact">Consultar sobre el campo →</a></section>
+</main>
+  <!-- Interactive Deterministic Chat Assistant -->
+  <div class="chat-widget">
+    <button class="chat-toggle" id="chat-toggle-btn" aria-label="Abrir asistente" data-i18n-aria-label="chat_open">💬</button>
+    <div class="chat-box" id="chat-widget-box">
+      <div class="chat-header">
+        <div>
+          <h4 data-i18n="chat_title">Asistente Campo Colonia</h4>
+          <small style="opacity: 0.85;" data-i18n="chat_subtitle">Respuestas automáticas inmediatas</small>
+        </div>
+        <button class="chat-close" id="chat-close-btn" aria-label="Cerrar asistente" data-i18n-aria-label="chat_close">&times;</button>
+      </div>
+      <div class="chat-messages" id="chat-messages-container">
+        <div class="chat-msg bot" data-i18n="chat_welcome">¡Hola! Soy el asistente virtual del campo de casi 116 ha en Colonia, de aptitud agrícola, ganadera, lechera y forestal. ¿En qué te puedo ayudar hoy?</div>
+      </div>
+      <div class="chat-quick">
+        <button type="button" class="chat-quick-btn" data-query="fraccionamiento y cantidad de casas" data-i18n-query="chat_query_subdivision" data-i18n="chat_quick_subdivision">▦ Fraccionamiento</button>
+        <button type="button" class="chat-quick-btn" data-query="calculadora de retorno y rentabilidad" data-i18n-query="chat_query_calculator" data-i18n="chat_quick_calculator">↗ Calculadora de retorno</button>
+        <button type="button" class="chat-quick-btn" data-query="forestación y Montes del Plata" data-i18n-query="chat_query_forestry" data-i18n="chat_quick_forestry">🌲 Forestación y Montes del Plata</button>
+        <button type="button" class="chat-quick-btn" data-query="precio" data-i18n-query="chat_query_price" data-i18n="chat_quick_price">💰 Precio</button>
+        <button type="button" class="chat-quick-btn" data-query="visita" data-i18n-query="chat_query_visit" data-i18n="chat_quick_visit">📅 Visita</button>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input-text" placeholder="Escribe tu consulta..." aria-label="Escribe tu consulta" data-i18n-placeholder="chat_placeholder" data-i18n-aria-label="chat_input_label">
+        <button id="chat-send-btn" data-i18n="chat_send">Enviar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p><strong data-i18n="footer_contact">Contacto Directo con Propietarios:</strong> Luciano Benech | Tel/WhatsApp: <a href="tel:+59899904884" style="color:#d4a373;">+598 99 904 884</a> | Email: <a href="mailto:lucianobenech@gmail.com" style="color:#d4a373;">lucianobenech@gmail.com</a></p>
+      <div class="footer-legal">
+        <p data-i18n="footer_legal">Aviso legal: La información aquí suministrada es meramente orientativa y descriptiva con base en registros catastrales y CONEAT oficiales. Toda oferta y boleto de reserva final está sujeta a la revisión notarial de títulos y acuerdos definitivos entre las partes intervinientes.</p>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>

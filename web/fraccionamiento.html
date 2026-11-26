@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="sub_page_title">Potencial de Fraccionamiento & Ordenamiento Territorial | Campo Colonia</title>
+  <meta name="description" data-i18n-content="sub_meta_description" content="Simulaciones de fraccionamiento rural y lotes sustentables en casi 116 ha en Colonia. Marco de ordenamiento territorial (Ley 18.308) y simulador interactivo de casas.">
+  <meta property="og:title" data-i18n-content="sub_page_title" content="Potencial de Fraccionamiento & Ordenamiento Territorial | Campo Colonia">
+  <meta property="og:description" data-i18n-content="sub_meta_description" content="Simulaciones de fraccionamiento rural y lotes sustentables en casi 116 ha en Colonia. Marco de ordenamiento territorial (Ley 18.308) y simulador interactivo de casas.">
+  <meta property="og:image" content="img/foto_02.jpg">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fraccionamiento.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/subdivision.js" defer></script>
+  <script src="js/assistant.js" defer></script>
+</head>
+<body class="subdivision-page">
+<a class="skip-link" href="#contenido" data-i18n="skip_main">Ir al contenido</a>
+  <header><div class="nav-container">
+    <a class="brand" href="index.html" data-language-link><span class="brand-mark" aria-hidden="true">C<span> / </span>C</span><span data-i18n="brand">Campo Colonia · Casi 116 ha</span></a>
+    <nav class="nav-links" aria-label="Navegación principal" data-i18n-aria-label="nav_label">
+      <a href="index.html" data-language-link data-i18n="nav_home">Inicio</a>
+      <a href="inversores.html" data-language-link data-i18n="nav_investors">Inversión & Calculadora</a>
+      <a href="fraccionamiento.html" data-language-link data-i18n="nav_subdivision" aria-current="page">Fraccionamiento</a>
+      <a href="eolico.html" data-language-link data-i18n="nav_eolic">Parque Eólico</a>
+      <a data-i18n="nav_technology" href="tecnologia.html" data-language-link>Tecnología &amp; IA</a>
+      <a href="index.html#contacto" data-language-link data-i18n="nav_contact">Contacto</a>
+    </nav>
+    <div class="lang-selector" role="group" aria-label="Idioma" data-i18n-aria-label="language_label">
+      <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true" onclick="setLanguage('es')">ES</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" onclick="setLanguage('en')">EN</button>
+      <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false" onclick="setLanguage('pt')">PT</button>
+      <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false" onclick="setLanguage('zh')">ZH</button>
+      <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false" onclick="setLanguage('ja')">JA</button>
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false" onclick="setLanguage('ko')">KO</button>
+    </div>
+  </div></header>
+  <main id="contenido">
+    <div class="report-topline">
+      <a class="report-back" href="index.html#fraccionamiento" data-language-link data-i18n="sub_back">← Volver al campo</a>
+      <span data-i18n="spec_surface_val">Casi 116 Hectáreas</span>
+    </div>
+
+    <!-- Hero Header -->
+    <section class="section sub-hero" aria-labelledby="sub-title">
+      <div class="sub-hero-copy">
+        <span data-i18n="sub_eyebrow" class="eyebrow">TERRITORIO, PAISAJE & ORDENAMIENTO TERRITORIAL</span>
+        <h1 data-i18n="sub_title" id="sub-title">Potencial de Fraccionamiento y Loteo</h1>
+        <p data-i18n="sub_lead" class="sub-lead">Simulaciones conceptuales para estudiar el desarrollo por etapas de casi 116 hectáreas en Paraje Tres Esquinas, Colonia: desde chacras rurales de 3 a 5 ha hasta un barrio de campo sustentable o un distrito mixto con parque ribereño en el Arroyo Colla.</p>
+        <div class="sub-actions">
+          <a data-i18n="sub_btn_sim" class="btn btn-primary" href="#simulador">Abrir Simulador de Lotes ↓</a>
+          <a data-i18n="sub_btn_planning" class="sub-text-link" href="#ordenamiento">Marco de Ordenamiento Territorial →</a>
+        </div>
+      </div>
+      <!-- Disclaimer Callout -->
+      <aside class="sub-disclaimer-card" aria-labelledby="sub-disclaimer-title">
+        <div class="disclaimer-badge"><span aria-hidden="true">⚖️</span> <span data-i18n="sub_disclaimer_badge">ESTUDIO CONCEPTUAL · CONDICIONES LEGALES</span></div>
+        <h2 id="sub-disclaimer-title" data-i18n="sub_disclaimer_title">Potencial a Futuro · Suelo Rural en Estado Actual</h2>
+        <p data-i18n="sub_disclaimer_text">El predio de los padrones 371 y 372 es actualmente suelo rural productivo con aptitud agrícola, ganadera, lechera y forestal. Las cifras y modelos presentados en esta página son simulaciones técnicas exploratorias para inversores y desarrolladores. No constituyen un loteo aprobado, fraccionamiento en venta ni un desarrollo urbano en ejecución. Toda división parcelaria o transformación de suelo requiere proyectos técnicos, autorizaciones de la Intendencia de Colonia, la Junta Departamental y el Ministerio de Ambiente bajo la Ley 18.308.</p>
+      </aside>
+    </section>
+
+    <!-- Stat Highlights -->
+    <section class="section sub-stats-section" aria-label="Datos base del territorio" data-i18n-aria-label="sub_stats_label">
+      <div class="sub-stats-grid">
+        <div class="sub-stat-card">
+          <strong data-i18n="sub_stat_area">Casi 116 ha</strong>
+          <span data-i18n="sub_stat_area_label">SUPERFICIE CONTINUA (115 HA Y FRACCIONES)</span>
+        </div>
+        <div class="sub-stat-card">
+          <strong data-i18n="sub_stat_water">Arroyo Colla</strong>
+          <span data-i18n="sub_stat_water_label">AGUA PERMANENTE Y CORREDOR BIOLÓGICO</span>
+        </div>
+        <div class="sub-stat-card">
+          <strong data-i18n="sub_stat_coneat">CONEAT 97</strong>
+          <span data-i18n="sub_stat_coneat_label">SUELOS ONDULADOS CON EXCELENTE DRENAJE</span>
+        </div>
+        <div class="sub-stat-card">
+          <strong data-i18n="sub_stat_status">Suelo Rural</strong>
+          <span data-i18n="sub_stat_status_label">RÉGIMEN VIGENTE · POTENCIAL POR EVALUAR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scenarios -->
+    <section class="section sub-scenarios-section" aria-labelledby="sub-scenarios-title">
+      <div class="section-header">
+        <span data-i18n="sub_scenarios_eyebrow" class="eyebrow">TRES MODELOS DE DESARROLLO</span>
+        <h2 data-i18n="sub_scenarios_title" id="sub-scenarios-title">Simulaciones de Capacidad y Escala</h2>
+        <p data-i18n="sub_scenarios_intro">Estimaciones ilustrativas calculadas sobre 115,5 hectáreas útiles considerando diferentes densidades y reservas de áreas comunes y caminería.</p>
+      </div>
+      <div class="sub-scenarios-grid">
+        <article class="scenario-card">
+          <span class="scenario-badge" data-i18n="sub_scen1_badge">ESCENARIO 01 · RÉGIMEN RURAL VIGENTE</span>
+          <h3 data-i18n="sub_scen1_title">Chacras de Campo Exclusivas (3 a 5 ha)</h3>
+          <div class="scenario-metric"><strong data-i18n="sub_scen1_range">22 a 32</strong> <span data-i18n="sub_scen1_unit">Chacras independientes</span></div>
+          <p data-i18n="sub_scen1_text">Bajo la normativa rural de Colonia (Ley 10.723, art. 16, mínimo general de 3 ha para predios rurales), este modelo proyecta entre 22 y 32 chacras de 30.000 a 50.000 m². Cada fracción puede albergar una vivienda unifamiliar de campo, parque, huerta orgánica, caballerizas y acceso a tajamares o al Arroyo Colla, preservando la privacidad absoluta y la identidad rural sin necesidad de recategorización de suelo.</p>
+          <ul class="scenario-features">
+            <li data-i18n="sub_scen1_f1">✓ Fracciones de 3 a 5 hectáreas cada una</li>
+            <li data-i18n="sub_scen1_f2">✓ Caminería interna privada de servidumbre</li>
+            <li data-i18n="sub_scen1_f3">✓ Máxima privacidad y preservación de pasturas</li>
+          </ul>
+        </article>
+
+        <article class="scenario-card scenario-highlight">
+          <span class="scenario-badge" data-i18n="sub_scen2_badge">ESCENARIO 02 · DESARROLLO SUSTENTABLE VÍA PAI</span>
+          <h3 data-i18n="sub_scen2_title">Barrio de Campo & Eco-Village (2.500 a 5.000 m²)</h3>
+          <div class="scenario-metric"><strong data-i18n="sub_scen2_range">120 a 180</strong> <span data-i18n="sub_scen2_unit">Lotes sustentables</span></div>
+          <p data-i18n="sub_scen2_text">A través de un Programa de Actuación Integrada (PAI, Ley 18.308) para enclave suburbano o turístico-residencial, se simula una comunidad planificada de 120 a 180 residencias. El masterplan reserva un 40% del campo (casi 46 ha) para parque lineal sobre el Arroyo Colla, senderos ecuestres, lagunas de retención pluvial, huertas comunitarias y reserva nativa.</p>
+          <ul class="scenario-features">
+            <li data-i18n="sub_scen2_f1">✓ Lotes amplios de 2.500 m² a 5.000 m²</li>
+            <li data-i18n="sub_scen2_f2">✓ 40% de superficie protegida para parque ribereño y recreación</li>
+            <li data-i18n="sub_scen2_f3">✓ Sujeto a aprobación de PAI e impacto ambiental (DINACEA)</li>
+          </ul>
+        </article>
+
+        <article class="scenario-card">
+          <span class="scenario-badge" data-i18n="sub_scen3_badge">ESCENARIO 03 · MODELO MIXTO PRODUCTIVO</span>
+          <h3 data-i18n="sub_scen3_title">Macro-Chacras Agro-Residenciales & Tecnológicas</h3>
+          <div class="scenario-metric"><strong data-i18n="sub_scen3_range">8 a 14</strong> <span data-i18n="sub_scen3_unit">Quintas / Micro-Campus (8 a 15 ha)</span></div>
+          <p data-i18n="sub_scen3_text">Diseñado para grupos de afinidad, fondos familiares o emprendedores tecnológicos. Combina residencias de alta gama con proyectos productivos sustentables (olivares, viñedos, bio-agricultura) o espacios de co-working y residencia para nómadas digitales en un entorno natural conectado.</p>
+          <ul class="scenario-features">
+            <li data-i18n="sub_scen3_f1">✓ Escala productiva de 8 a 15 hectáreas por unidad</li>
+            <li data-i18n="sub_scen3_f2">✓ Compatibilidad con la cuádruple vocación del predio</li>
+            <li data-i18n="sub_scen3_f3">✓ Integración con micro-generación solar y fibra óptica</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Simulator -->
+    <section id="simulador" class="section sub-simulator-section" aria-labelledby="sim-title">
+      <div class="section-header">
+        <span data-i18n="sim_eyebrow" class="eyebrow">HERRAMIENTA EXPLORATORIA</span>
+        <h2 data-i18n="sim_title" id="sim-title">Simulador Interactivo de Lotes y Casas</h2>
+        <p data-i18n="sim_intro">Modificá los supuestos de tamaño promedio de lote y el porcentaje destinado a áreas comunes y caminería para visualizar la capacidad teórica del terreno.</p>
+      </div>
+
+      <div class="sim-layout">
+        <fieldset class="sim-controls">
+          <legend data-i18n="sim_legend">Parámetros de la Simulación</legend>
+
+          <div class="sim-control-group">
+            <div class="sim-label-row">
+              <label for="sim-lot-size" data-i18n="sim_lot_size_lbl">Tamaño promedio de lote / fracción</label>
+              <output id="sim-lot-size-val">5.000 m² (0,5 ha)</output>
+            </div>
+            <input type="range" id="sim-lot-size" min="2500" max="50000" step="500" value="5000" aria-describedby="sim-lot-note">
+            <div class="sim-range-marks" aria-hidden="true">
+              <span>2.500 m²</span>
+              <span>10.000 m² (1 ha)</span>
+              <span>30.000 m² (3 ha)</span>
+              <span>50.000 m² (5 ha)</span>
+            </div>
+            <small id="sim-lot-note" data-i18n="sim_lot_size_note">Desde lotes de barrio de campo (2.500 m²) hasta chacras rurales completas (3 a 5 ha).</small>
+          </div>
+
+          <div class="sim-control-group">
+            <div class="sim-label-row">
+              <label for="sim-common-area" data-i18n="sim_common_area_lbl">Reserva para espacios comunes, arroyo y caminos</label>
+              <output id="sim-common-area-val">35%</output>
+            </div>
+            <input type="range" id="sim-common-area" min="15" max="50" step="1" value="35" aria-describedby="sim-common-note">
+            <div class="sim-range-marks" aria-hidden="true">
+              <span>15%</span>
+              <span>30%</span>
+              <span>50%</span>
+            </div>
+            <small id="sim-common-note" data-i18n="sim_common_area_note">Porcentaje del campo preservado para parque lineal Arroyo Colla, drenajes, senderos y accesos.</small>
+          </div>
+
+          <div class="sim-presets">
+            <span data-i18n="sim_presets_title">Configuraciones rápidas:</span>
+            <button type="button" class="sim-preset-btn" data-preset="chacras" data-i18n="sim_preset_chacras">Chacras 3 ha</button>
+            <button type="button" class="sim-preset-btn" data-preset="barrio" data-i18n="sim_preset_barrio">Barrio 5.000 m²</button>
+            <button type="button" class="sim-preset-btn" data-preset="ecovillage" data-i18n="sim_preset_ecovillage">Eco-Village 2.500 m²</button>
+          </div>
+        </fieldset>
+
+        <div class="sim-results">
+          <h3 data-i18n="sim_results_title">Resultados de la Simulación</h3>
+          <div class="sim-results-grid">
+            <div class="sim-result-card sim-card-main">
+              <span data-i18n="sim_res_lots_lbl">Fracciones / Casas estimadas</span>
+              <strong id="sim-result-count">150</strong>
+              <small data-i18n="sim_res_lots_sub">Unidades unifamiliares teóricas</small>
+            </div>
+            <div class="sim-result-card">
+              <span data-i18n="sim_res_priv_area">Área privada de lotes</span>
+              <strong id="sim-result-priv-area">75,1 ha</strong>
+              <small id="sim-result-priv-pct">65% del territorio</small>
+            </div>
+            <div class="sim-result-card">
+              <span data-i18n="sim_res_pub_area">Área común y parque arroyo</span>
+              <strong id="sim-result-pub-area">40,4 ha</strong>
+              <small id="sim-result-pub-pct">35% de reserva verde</small>
+            </div>
+            <div class="sim-result-card">
+              <span data-i18n="sim_res_density">Densidad habitacional</span>
+              <strong id="sim-result-density">1,3 casas / ha</strong>
+              <small data-i18n="sim_res_density_sub">Muy baja densidad paisajística</small>
+            </div>
+          </div>
+
+          <div class="sim-visual-bar" aria-hidden="true">
+            <div class="sim-bar-priv" id="sim-bar-priv" style="width: 65%;"><span>Área privada</span></div>
+            <div class="sim-bar-pub" id="sim-bar-pub" style="width: 35%;"><span>Parque y reserva</span></div>
+          </div>
+          <p class="sim-disclaimer-note" data-i18n="sim_result_disclaimer">* Cálculo teórico sobre 115,5 hectáreas. No deduce afectaciones catastrales específicas ni asegura factibilidad hidráulica o aprobación gubernamental.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ordenamiento Territorial -->
+    <section id="ordenamiento" class="section sub-planning-section" aria-labelledby="planning-title">
+      <div class="section-header">
+        <span data-i18n="planning_eyebrow" class="eyebrow">MARCO NORMATIVO E INSTITUCIONAL</span>
+        <h2 data-i18n="planning_title" id="planning-title">Ordenamiento Territorial en Uruguay (Ley 18.308)</h2>
+        <p data-i18n="planning_intro">Comprender las reglas de juego: cómo se clasifica el suelo en Uruguay y cuáles son los instrumentos legales para evaluar una transformación territorial.</p>
+      </div>
+
+      <div class="planning-grid">
+        <article class="planning-card">
+          <span class="planning-num" aria-hidden="true">01</span>
+          <h3 data-i18n="plan_cat_title">Categorías de Suelo (Ley 18.308)</h3>
+          <p data-i18n="plan_cat_text">La Ley de Ordenamiento Territorial clasifica el territorio en Suelo Rural (productivo o natural), Suburbano y Urbano. El predio de Tres Esquinas es actualmente Suelo Rural. La ley prohíbe fraccionamientos de carácter urbano en suelo rural sin el instrumento de planificación correspondiente.</p>
+        </article>
+
+        <article class="planning-card">
+          <span class="planning-num" aria-hidden="true">02</span>
+          <h3 data-i18n="plan_pai_title">Programa de Actuación Integrada (PAI)</h3>
+          <p data-i18n="plan_pai_text">Para desarrollar barrios de campo o enclaves residenciales/turísticos (suelo suburbano), la Ley 18.308 (artículos 21, 21 BIS y 34) establece el PAI. El inversor presenta un masterplan con estudio ambiental, dotación de servicios e infraestructura para aprobación de la Intendencia y Junta Departamental de Colonia.</p>
+        </article>
+
+        <article class="planning-card">
+          <span class="planning-num" aria-hidden="true">03</span>
+          <h3 data-i18n="plan_min_title">Mínimo Rural de 3 ha (Ley 10.723, art. 16)</h3>
+          <p data-i18n="plan_min_text">Si se mantiene el régimen rural tradicional sin PAI, la legislación en el departamento de Colonia establece una superficie mínima general de 3 hectáreas por predio rural independiente, descontando calzadas o servidumbres de paso. Es el marco aplicable para chacras de campo exclusivas.</p>
+        </article>
+
+        <article class="planning-card">
+          <span class="planning-num" aria-hidden="true">04</span>
+          <h3 data-i18n="plan_water_title">Protección Ribereña del Arroyo Colla</h3>
+          <p data-i18n="plan_water_text">El Código de Aguas (Ley 14.859) y las directrices ambientales exigen retiros de protección ribereña a lo largo de cursos de agua permanentes. En cualquier masterplan, la ribera del Arroyo Colla se destina a parque lineal de preservación ecológica, protegiendo el monte nativo y la calidad hídrica.</p>
+        </article>
+      </div>
+
+      <div class="planning-sources">
+        <h4 data-i18n="plan_sources_title">Fuentes normativas oficiales:</h4>
+        <div class="source-links">
+          <a href="https://www.impo.com.uy/bases/leyes/18308-2008" target="_blank" rel="noopener noreferrer" data-i18n="plan_src_18308">IMPO · Ley 18.308 de Ordenamiento Territorial y Desarrollo Sostenible</a>
+          <a href="https://www.impo.com.uy/bases/leyes/18308-2008/21_BIS" target="_blank" rel="noopener noreferrer" data-i18n="plan_src_pai">IMPO · Art. 21 y 21 BIS: Instrumentos PAI y PAI Abreviado</a>
+          <a href="https://www.impo.com.uy/bases/leyes/10723-1946/16" target="_blank" rel="noopener noreferrer" data-i18n="plan_src_10723">IMPO · Ley 10.723 Art. 16: Mínimos de fraccionamiento rural en Colonia</a>
+          <a href="https://www.impo.com.uy/bases/codigo-aguas/14859-1978" target="_blank" rel="noopener noreferrer" data-i18n="plan_src_water">IMPO · Código de Aguas (Ley 14.859)</a>
+          <a href="https://colonia.gub.uy" target="_blank" rel="noopener noreferrer" data-i18n="plan_src_colonia">Intendencia de Colonia · Directrices Departamentales de Ordenamiento Territorial</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Actions -->
+    <section class="section sub-next-section">
+      <div class="sub-next-box">
+        <h2 data-i18n="sub_next_title">¿Interesado en evaluar el potencial de desarrollo?</h2>
+        <p data-i18n="sub_next_text">Solicitá el plano de mensura de los padrones 371 y 372, antecedentes catastrales e información sobre acceso vial y agua para iniciar un estudio técnico preliminar.</p>
+        <div class="sub-next-actions">
+          <a class="btn btn-primary" href="index.html#contacto" data-language-link data-i18n="sub_next_contact">Contactar a los Propietarios →</a>
+          <a class="btn btn-secondary" href="inversores.html" data-language-link data-i18n="sub_next_investors">Ver Calculadora de Retorno Financiero</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Deterministic Chat Assistant -->
+  <div class="chat-widget">
+    <button class="chat-toggle" id="chat-toggle-btn" aria-label="Abrir asistente" data-i18n-aria-label="chat_open">💬</button>
+    <div class="chat-box" id="chat-widget-box">
+      <div class="chat-header">
+        <div>
+          <h4 data-i18n="chat_title">Asistente Campo Colonia</h4>
+          <small style="opacity: 0.85;" data-i18n="chat_subtitle">Respuestas automáticas inmediatas</small>
+        </div>
+        <button class="chat-close" id="chat-close-btn" aria-label="Cerrar asistente" data-i18n-aria-label="chat_close">&times;</button>
+      </div>
+      <div class="chat-messages" id="chat-messages-container">
+        <div class="chat-msg bot" data-i18n="chat_welcome">¡Hola! Soy el asistente virtual del campo de casi 116 ha en Colonia, de aptitud agrícola, ganadera, lechera y forestal. ¿En qué te puedo ayudar hoy?</div>
+      </div>
+      <div class="chat-quick">
+        <button type="button" class="chat-quick-btn" data-query="fraccionamiento y cantidad de casas" data-i18n-query="chat_query_subdivision" data-i18n="chat_quick_subdivision">▦ Fraccionamiento</button>
+        <button type="button" class="chat-quick-btn" data-query="calculadora de retorno y rentabilidad" data-i18n-query="chat_query_calculator" data-i18n="chat_quick_calculator">↗ Calculadora de retorno</button>
+        <button type="button" class="chat-quick-btn" data-query="forestación y Montes del Plata" data-i18n-query="chat_query_forestry" data-i18n="chat_quick_forestry">🌲 Forestación y Montes del Plata</button>
+        <button type="button" class="chat-quick-btn" data-query="precio" data-i18n-query="chat_query_price" data-i18n="chat_quick_price">💰 Precio</button>
+        <button type="button" class="chat-quick-btn" data-query="visita" data-i18n-query="chat_query_visit" data-i18n="chat_quick_visit">📅 Visita</button>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input-text" placeholder="Escribe tu consulta..." aria-label="Escribe tu consulta" data-i18n-placeholder="chat_placeholder" data-i18n-aria-label="chat_input_label">
+        <button id="chat-send-btn" data-i18n="chat_send">Enviar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p><strong data-i18n="footer_contact">Contacto Directo con Propietarios:</strong> Luciano Benech | Tel/WhatsApp: <a href="tel:+59899904884" style="color:#d4a373;">+598 99 904 884</a> | Email: <a href="mailto:lucianobenech@gmail.com" style="color:#d4a373;">lucianobenech@gmail.com</a></p>
+      <div class="footer-legal">
+        <p data-i18n="footer_legal">Aviso legal: La información aquí suministrada es meramente orientativa y descriptiva con base en registros catastrales y CONEAT oficiales. Toda oferta y boleto de reserva final está sujeta a la revisión notarial de títulos y acuerdos definitivos entre las partes intervinientes.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
