@@ -31,7 +31,7 @@ def create_graphics():
     # Text
     draw.text((50, 770), "CAMPO EN VENTA · COLONIA, URUGUAY", fill=(212, 163, 115, 255))
     draw.text((50, 810), "115 ha · Agrícola - Ganadero · CONEAT 97", fill=(255, 255, 255, 255))
-    draw.text((50, 860), "USD 862.500 (USD 7.500/ha) · Acepta Financiación", fill=(254, 250, 224, 255))
+    draw.text((50, 860), "USD 920.000 (USD 8.000/ha) · Acepta Financiación", fill=(254, 250, 224, 255))
     draw.text((50, 930), "Contacto Directo con Propietarios:", fill=(200, 200, 200, 255))
     draw.text((50, 970), "WhatsApp: +598 99 904 884 | lucianobenech@gmail.com", fill=(255, 255, 255, 255))
     
@@ -50,8 +50,8 @@ def create_graphics():
     draw_b.text((40, 110), "CAMPO 115 ha", fill=(255, 255, 255, 255))
     draw_b.text((40, 170), "Paraje Tres Esquinas · 18 km de Rosario", fill=(220, 220, 220, 255))
     draw_b.text((40, 230), "• Aptitud Agrícola - Ganadera\n• Índice CONEAT 97 promedio\n• Aguadas naturales y tajamares\n• Actualmente arrendado con renta", fill=(255, 255, 255, 255))
-    draw_b.text((40, 370), "USD 862.500", fill=(254, 250, 224, 255))
-    draw_b.text((40, 420), "USD 7.500 / ha (Acepta Financiación)", fill=(212, 163, 115, 255))
+    draw_b.text((40, 370), "USD 920.000", fill=(254, 250, 224, 255))
+    draw_b.text((40, 420), "USD 8.000 / ha (Acepta Financiación)", fill=(212, 163, 115, 255))
     draw_b.text((40, 500), "Contacto: +598 99 904 884\nlucianobenech@gmail.com", fill=(255, 255, 255, 255))
     
     banner.convert("RGB").save(os.path.join(PIEZAS_DIR, "banner_redes_1200x630.jpg"), quality=95)
@@ -70,7 +70,7 @@ def create_graphics():
     
     draw_s.text((60, 1440), "COLONIA · TRES ESQUINAS", fill=(212, 163, 115, 255))
     draw_s.text((60, 1500), "115 HECTÁREAS EN VENTA", fill=(255, 255, 255, 255))
-    draw_s.text((60, 1570), "USD 862.500 · CONEAT 97 · Con Renta", fill=(254, 250, 224, 255))
+    draw_s.text((60, 1570), "USD 920.000 · CONEAT 97 · Con Renta", fill=(254, 250, 224, 255))
     draw_s.text((60, 1670), "Toca aquí para coordinar visita:", fill=(200, 200, 200, 255))
     draw_s.text((60, 1720), "WhatsApp: +598 99 904 884", fill=(255, 255, 255, 255))
     draw_s.text((60, 1770), "lucianobenech@gmail.com", fill=(212, 163, 115, 255))
@@ -88,7 +88,7 @@ def create_video():
         "a solo 18 kilómetros de la ciudad de Rosario. "
         "Aptitud agrícola ganadera de primer nivel, con índice CONEAT promedio 97 y aguadas naturales. "
         "Propiedad actualmente arrendada con renta activa. "
-        "Precio total: 862.500 dólares. Acepta facilidades de pago. "
+        "Precio total: 920.000 dólares. Acepta facilidades de pago. "
         "Venta directa con sus propietarios. Contacto al más 598 99 904 884 o por correo a lucianobenech@gmail.com."
     )
     

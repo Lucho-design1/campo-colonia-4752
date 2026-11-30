@@ -1,6 +1,6 @@
 # 🗺️ Mapa Estratégico de Canales y Lugares de Difusión
 ### Establecimiento Rural: 115 ha en Paraje Tres Esquinas, Colonia (Padrones 371 y 372)
-**Precio:** USD 862.500 (USD 7.500/ha) | **CONEAT:** 97 | **Contacto:** Luciano Benech (+598 99 904 884 · lucianobenech@gmail.com)
+**Precio:** USD 920.000 (USD 8.000/ha) | **CONEAT:** 97 | **Contacto:** Luciano Benech (+598 99 904 884 · lucianobenech@gmail.com)
 
 ---
 

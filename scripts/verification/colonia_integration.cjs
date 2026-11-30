@@ -101,7 +101,7 @@ function verifyTranslations(env,lang) {
  if(env.page==='index.html'){
   equal(new URL(document.getElementById('btn-hero-wa').href).searchParams.get('text'),dict.whatsapp_message,'WhatsApp localized');
   const schema=JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent);
-  equal(schema.name,dict.property_title,'schema localized');equal(schema.offers.price,'862500','asking price retained');
+  equal(schema.name,dict.property_title,'schema localized');equal(schema.offers.price,'920000','asking price retained');
  }
  verifyAria(env);
 }
@@ -155,8 +155,8 @@ async function verifyInternational(env) {
    ok(node.textContent.includes(new Intl.NumberFormat(locale,{maximumFractionDigits:0}).format(value)),'international prices localize '+value);
   }
   for(const node of document.querySelectorAll('[data-intl-discount]')){
-   const reference=Number(node.attrs['data-intl-discount']);const difference=(1-7500/reference)*100;
-   if(reference>7500)ok(node.textContent.includes(new Intl.NumberFormat(locale,{minimumFractionDigits:1,maximumFractionDigits:1}).format(Math.abs(difference))),'international discount computed '+reference);
+   const reference=Number(node.attrs['data-intl-discount']);const difference=(1-8000/reference)*100;
+   if(reference>8000)ok(node.textContent.includes(new Intl.NumberFormat(locale,{minimumFractionDigits:1,maximumFractionDigits:1}).format(Math.abs(difference))),'international discount computed '+reference);
   }
   for(const bar of bars){ok(bar.querySelector('.intl-region').textContent.trim(),'region has localized native accessible name');ok(bar.querySelector('.intl-rating').textContent.trim(),'region name contains credit information');ok(bar.querySelector('.intl-tax').textContent.trim(),'region name contains export duty information');}
  }

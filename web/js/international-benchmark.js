@@ -6,8 +6,8 @@
   'use strict';
 
   const HECTARES = 115; // Official registered hectares base (115 ha + fractions, ~116 ha)
-  const CURRENT_PRICE_HA = 7500;
-  const CURRENT_TOTAL = HECTARES * CURRENT_PRICE_HA; // 862,500 USD
+  const CURRENT_PRICE_HA = 8000;
+  const CURRENT_TOTAL = HECTARES * CURRENT_PRICE_HA; // 920,000 USD
 
   const BENCHMARKS = {
     us: {

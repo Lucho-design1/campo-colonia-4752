@@ -94,7 +94,7 @@ eq(ctx.normalizeAssistantText('１５．９２１'), '15.921', 'full-width numer
 ok(ctx.getAssistantEntry('Can you tell us the price?', 'en').link !== 'international', 'English us is not US country intent');
 ok(!ctx.getAssistantEntry('ganadería', 'es').link?.startsWith('technology'), 'Spanish substring IA does not capture cattle');
 for (const [lang, query] of [['zh', '这块土地的价值多少钱'], ['ja', 'この土地の地価はいくらですか'], ['ko', '토지 가격은 얼마인가요']]) {
-  ok(ctx.getAssistantReply(query, lang).includes('862,500'), lang + ' property price does not route to historical prices');
+  ok(ctx.getAssistantReply(query, lang).includes('920,000'), lang + ' property price does not route to historical prices');
 }
 for (const [lang, query] of [['ja', '家畜の飼育はできますか'], ['ko', '소를 기를 수 있나요']]) {
   ok(ctx.getAssistantReply(query, lang).includes('91%'), lang + ' ordinary livestock suitability query');
@@ -108,7 +108,7 @@ for (const lang of ['zh', 'ja', 'ko']) {
 // Independent recurrence checks verify unchanged calculations after localization.
 const {calculateProjection, internalRateOfReturn, doublingTime} = require(process.cwd() + '/' + root + 'js/calculator.js');
 for (const years of [5, 10, 15, 20]) for (const rentPercent of [2.5, 3.2, 5]) for (const appreciationPercent of [3, 6, 8]) {
-  const price = 862500, result = calculateProjection({price, years, rentPercent, appreciationPercent});
+  const price = 920000, result = calculateProjection({price, years, rentPercent, appreciationPercent});
   near(result.annualRent, price * rentPercent / 100);
   near(result.landValue, price * (1 + appreciationPercent / 100) ** years);
   near(result.gain, result.landValue - price + result.annualRent * years);

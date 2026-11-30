@@ -22,7 +22,7 @@ Datos clave del establecimiento:
 • Suelos: 103,71 ha Grupo 5.02b y 10,29 ha Grupo 5.5 (alta fertilidad).
 • Aguadas naturales y tajamares en funcionamiento.
 • Actualmente arrendado con renta activa.
-• Precio: USD 862.500 (USD 7.500/ha). Aceptamos evaluar condiciones de financiación.
+• Precio: USD 920.000 (USD 8.000/ha). Aceptamos evaluar condiciones de financiación.
 
 Títulos y antecedentes totalmente al día.
 
@@ -48,7 +48,7 @@ Estimado/a [Nombre del Profesional],
 
 Le escribo brevemente para comentarle que tenemos disponible para la venta un campo familiar de 115 hectáreas en Paraje Tres Esquinas, a 18 km de Rosario, departamento de Colonia.
 
-El predio cuenta con índice CONEAT 97, aptitud agrícola-ganadera y se encuentra actualmente arrendado generando renta productiva. Su precio es de USD 862.500 (USD 7.500/ha) con posibilidad de financiación privada.
+El predio cuenta con índice CONEAT 97, aptitud agrícola-ganadera y se encuentra actualmente arrendado generando renta productiva. Su precio es de USD 920.000 (USD 8.000/ha) con posibilidad de financiación privada.
 
 Toda la documentación antecedente se encuentra ordenada y a entera disposición para estudio notarial. Ponemos a su disposición el sitio oficial con la ficha completa, fotos y antecedentes: https://fastidious-klepon-6ab494.netlify.app
 (Ficha PDF directa: https://fastidious-klepon-6ab494.netlify.app/FICHA_TECNICA_CAMPO_COLONIA_115HA.pdf)
@@ -66,6 +66,6 @@ lucianobenech@gmail.com
 
 ## 3. Mensaje Breve para Productores Vecinos / Arrendatarios de la Zona (WhatsApp)
 ```text
-Hola [Nombre], ¿cómo estás? Te escribo de parte de la familia Benech. Te quería comentar por si es de tu interés o el de algún conocido de la zona: tenemos a la venta el campo de 115 ha en Tres Esquinas (CONEAT 97, suelos 5.02b y 5.5 con aguada). El precio fijado es de USD 7.500 la hectárea y estamos abiertos a evaluar facilidades de pago.
+Hola [Nombre], ¿cómo estás? Te escribo de parte de la familia Benech. Te quería comentar por si es de tu interés o el de algún conocido de la zona: tenemos a la venta el campo de 115 ha en Tres Esquinas (CONEAT 97, suelos 5.02b y 5.5 con aguada). El precio fijado es de USD 8.000 la hectárea y estamos abiertos a evaluar facilidades de pago.
 Te paso el link de la web para que veas las fotos y los suelos: https://fastidious-klepon-6ab494.netlify.app Si te interesa conversarlo o pasar a recorrerlo, avisame y coordinamos. ¡Un abrazo!
 ```

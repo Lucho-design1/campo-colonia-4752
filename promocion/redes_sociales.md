@@ -8,7 +8,7 @@ Objetivo: Maximizar alcance entre productores uruguayos, inversores argentinos y
 | Día | Red / Canal | Formato | Contenido Principal | Llamado a la Acción (CTA) |
 |---|---|---|---|---|
 | **Día 1** | LinkedIn + Facebook | Banner 1200x630 | Anuncio de venta directa. 115 ha en Tres Esquinas, Colonia. CONEAT 97 y aptitud mixta. | Enlace a la web y WhatsApp directo |
-| **Día 2** | WhatsApp Estados | Historia 1080x1920 | Foto panorámica al atardecer: "Campo con renta agrícola en Colonia. USD 7.500/ha". | "Respondé este estado para ficha técnica" |
+| **Día 2** | WhatsApp Estados | Historia 1080x1920 | Foto panorámica al atardecer: "Campo con renta agrícola en Colonia. USD 8.000/ha". | "Respondé este estado para ficha técnica" |
 | **Día 3** | Instagram Reels / TikTok | Video horizontal/clip | Recorrida del campo con locución explicando suelo 5.5 de alta fertilidad. | "Comentá CAMPO o link en bio" |
 | **Día 4** | Twitter / X | Tweet con foto | Ficha técnica resumida: 115 ha, CONEAT 97, aguadas permanentes y tajamar. Acepta financiación. | WhatsApp: +598 99 904 884 |
 | **Día 5** | Grupos Facebook Agro | Post cuadrado | Publicación en "Productores Rurales de Colonia y Soriano": Consulta sobre campo en venta. | Enlace al WhatsApp de Luciano |

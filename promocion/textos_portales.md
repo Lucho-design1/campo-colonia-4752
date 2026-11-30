@@ -9,7 +9,7 @@ Copiar y pegar directamente en las plataformas seleccionadas.
 **Título (Optimizado SEO):**  
 `Campo 115 ha en Colonia · Agrícola Ganadero · CONEAT 97 · Paraje Tres Esquinas · Con Renta`
 
-**Precio:** USD 862.500 (USD 7.500 / ha)  
+**Precio:** USD 920.000 (USD 8.000 / ha)  
 **Ubicación:** Paraje Tres Esquinas, Departamento de Colonia (a 18 km de Rosario)  
 **Operación:** Venta Directa de Propietarios
 
@@ -32,7 +32,7 @@ CARACTERÍSTICAS PRINCIPALES:
 • Aptitud para fraccionamiento.
 
 CONDICIONES COMERCIALES:
-• Precio Total: USD 862.500 (USD 7.500 / ha).
+• Precio Total: USD 920.000 (USD 8.000 / ha).
 • Financiación: Se aceptan propuestas de financiación privada a conversar.
 • Títulos y documentación al día, listos para estudio notarial.
 
@@ -55,7 +55,7 @@ Correo electrónico: lucianobenech@gmail.com
 🌾 VENTA DE CAMPO EN COLONIA — 115 ha (Paraje Tres Esquinas, a 18 km de Rosario).
 Aptitud Agrícola - Ganadera | CONEAT 97 promedio | Aguadas naturales y tajamar.
 Propiedad actualmente arrendada con renta activa.
-Precio: USD 862.500 (USD 7.500/ha) — Acepta facilidades de pago.
+Precio: USD 920.000 (USD 8.000/ha) — Acepta facilidades de pago.
 Venta directa de propietarios.
 Sitio web con fotos y mapa: https://fastidious-klepon-6ab494.netlify.app
 Consultas y visitas técnicas por WhatsApp: +598 99 904 884 o lucianobenech@gmail.com
@@ -67,7 +67,7 @@ Consultas y visitas técnicas por WhatsApp: +598 99 904 884 o lucianobenech@gmai
 *(Versión en Inglés)*
 
 **Title:** `Prime 115 ha Agricultural & Cattle Farm in Colonia, Uruguay (CONEAT 97)`  
-**Price:** USD 862,500 (USD 7,500/ha)  
+**Price:** USD 920,000 (USD 8,000/ha)  
 **Location:** Tres Esquinas, Colonia Department, Uruguay (18 km from Rosario)
 
 **Body:**

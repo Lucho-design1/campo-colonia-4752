@@ -292,7 +292,7 @@ const FAQS = {
         "servidumbre",
         "indemnizacion"
       ],
-      "response": "La calculadora en inversores.html#calculadora combina dos motores: renta anual y plusvalía del campo. Parte de USD 862.500, renta de 3,2% y apreciación de 6% como escenarios editables, sin garantía. Calcula renta acumulada sin reinversión, valor final y ganancia total, además de TIR con renta anual y venta final. El payback simple mide la recuperación solo por rentas; duplicar el valor total incluye tierra y rentas acumuladas. No descuenta costos, impuestos ni vacancia.",
+      "response": "La calculadora en inversores.html#calculadora combina dos motores: renta anual y plusvalía del campo. Parte de USD 920.000, renta de 3,2% y apreciación de 6% como escenarios editables, sin garantía. Calcula renta acumulada sin reinversión, valor final y ganancia total, además de TIR con renta anual y venta final. El payback simple mide la recuperación solo por rentas; duplicar el valor total incluye tierra y rentas acumuladas. No descuenta costos, impuestos ni vacancia.",
       "link": "calculator"
     },
     {
@@ -433,7 +433,7 @@ const FAQS = {
         "precios argentina",
         "arbitraje"
       ],
-      "response": "La comparativa toma USD 29.500/ha como referencia orientativa de tierras agrícolas prime del Corn Belt (Iowa / Illinois), frente a USD 7.500/ha de este campo de casi 116 hectáreas en Colonia: un precio 74,6% menor. El benchmark extranjero es ilustrativo; USDA NASS aporta el contexto oficial y sus propias categorías, fechas y unidades. No representa un promedio oficial de toda la región ni una equivalencia de suelos, rendimientos o mejoras. Consulta la tabla y sus fuentes para contrastar precio, marco institucional y derechos de exportación.",
+      "response": "La comparativa toma USD 29.500/ha como referencia orientativa de tierras agrícolas prime del Corn Belt (Iowa / Illinois), frente a USD 8.000/ha de este campo de casi 116 hectáreas en Colonia: un precio 72,9% menor. El benchmark extranjero es ilustrativo; USDA NASS aporta el contexto oficial y sus propias categorías, fechas y unidades. No representa un promedio oficial de toda la región ni una equivalencia de suelos, rendimientos o mejoras. Consulta la tabla y sus fuentes para contrastar precio, marco institucional y derechos de exportación.",
       "link": "international"
     },
     {
@@ -444,7 +444,7 @@ const FAQS = {
         "australianos",
         "australianas"
       ],
-      "response": "La referencia orientativa australiana es USD 18.500/ha para tierras prime de Riverina y Western Districts (NSW / Victoria). Frente a ella, los USD 7.500/ha de este campo de casi 116 hectáreas en Colonia representan un precio 59,5% menor. ABARES y Rural Bank aportan contexto de mercado con sus propios períodos, categorías y valores en AUD. El benchmark en USD es ilustrativo, no un promedio oficial homogéneo ni una tasación; riego, suelos, infraestructura y tipo de cambio influyen en cada operación. La tabla permite revisar también el contexto institucional.",
+      "response": "La referencia orientativa australiana es USD 18.500/ha para tierras prime de Riverina y Western Districts (NSW / Victoria). Frente a ella, los USD 8.000/ha de este campo de casi 116 hectáreas en Colonia representan un precio 56,8% menor. ABARES y Rural Bank aportan contexto de mercado con sus propios períodos, categorías y valores en AUD. El benchmark en USD es ilustrativo, no un promedio oficial homogéneo ni una tasación; riego, suelos, infraestructura y tipo de cambio influyen en cada operación. La tabla permite revisar también el contexto institucional.",
       "link": "international",
       "requireAnyKeywords": [
         "tierra",
@@ -464,7 +464,7 @@ const FAQS = {
         "nsw",
         "victoria"
       ],
-      "response": "La referencia orientativa australiana es USD 18.500/ha para tierras prime de Riverina y Western Districts (NSW / Victoria). Frente a ella, los USD 7.500/ha de este campo de casi 116 hectáreas en Colonia representan un precio 59,5% menor. ABARES y Rural Bank aportan contexto de mercado con sus propios períodos, categorías y valores en AUD. El benchmark en USD es ilustrativo, no un promedio oficial homogéneo ni una tasación; riego, suelos, infraestructura y tipo de cambio influyen en cada operación. La tabla permite revisar también el contexto institucional.",
+      "response": "La referencia orientativa australiana es USD 18.500/ha para tierras prime de Riverina y Western Districts (NSW / Victoria). Frente a ella, los USD 8.000/ha de este campo de casi 116 hectáreas en Colonia representan un precio 56,8% menor. ABARES y Rural Bank aportan contexto de mercado con sus propios períodos, categorías y valores en AUD. El benchmark en USD es ilustrativo, no un promedio oficial homogéneo ni una tasación; riego, suelos, infraestructura y tipo de cambio influyen en cada operación. La tabla permite revisar también el contexto institucional.",
       "link": "international"
     },
     {
@@ -477,7 +477,7 @@ const FAQS = {
         "pergamino",
         "venado tuerto"
       ],
-      "response": "La comparativa usa USD 14.000/ha como referencia orientativa para la Pampa Húmeda / Zona Núcleo (Pergamino / Venado Tuerto). Los USD 7.500/ha del campo de casi 116 hectáreas en Colonia son 46,4% menores. La referencia argentina es ilustrativa: CAIR aporta contexto del mercado rural, sin acreditar un promedio oficial de toda la zona. Compara aptitud, rendimientos, mejoras, riesgo soberano y derechos de exportación por producto y fecha; una alícuota histórica de soja de 33% no corresponde automáticamente a todos los cultivos ni a la normativa vigente.",
+      "response": "La comparativa usa USD 14.000/ha como referencia orientativa para la Pampa Húmeda / Zona Núcleo (Pergamino / Venado Tuerto). Los USD 8.000/ha del campo de casi 116 hectáreas en Colonia son 42,9% menores. La referencia argentina es ilustrativa: CAIR aporta contexto del mercado rural, sin acreditar un promedio oficial de toda la zona. Compara aptitud, rendimientos, mejoras, riesgo soberano y derechos de exportación por producto y fecha; una alícuota histórica de soja de 33% no corresponde automáticamente a todos los cultivos ni a la normativa vigente.",
       "link": "international"
     },
     {
@@ -486,7 +486,7 @@ const FAQS = {
         "colonia",
         "uruguay"
       ],
-      "response": "Colonia registró USD 9.707/ha como promedio departamental DIEA en 2025 y Uruguay USD 4.178/ha como promedio nacional. Este campo de casi 116 hectáreas en Tres Esquinas se ofrece con referencia comercial de USD 7.500/ha: 22,7% por debajo de Colonia y 79,5% por encima del promedio nacional. La tabla también lo compara con referencias ilustrativas de EE.UU. (USD 29.500/ha), Australia (USD 18.500/ha) y Argentina Núcleo (USD 14.000/ha). Son contextos productivos distintos; los promedios no tasan el predio.",
+      "response": "Colonia registró USD 9.707/ha como promedio departamental DIEA en 2025 y Uruguay USD 4.178/ha como promedio nacional. Este campo de casi 116 hectáreas en Tres Esquinas se ofrece con referencia comercial de USD 8.000/ha: 17,6% por debajo de Colonia y 91,5% por encima del promedio nacional. La tabla también lo compara con referencias ilustrativas de EE.UU. (USD 29.500/ha), Australia (USD 18.500/ha) y Argentina Núcleo (USD 14.000/ha). Son contextos productivos distintos; los promedios no tasan el predio.",
       "link": "international",
       "requireAnyKeywords": [
         "comparativa",
@@ -516,7 +516,7 @@ const FAQS = {
         "calificacion crediticia",
         "retenciones"
       ],
-      "response": "La comparativa internacional reúne seis referencias en USD/ha: EE.UU. Corn Belt 29.500; Australia 18.500; Argentina Zona Núcleo 14.000; Colonia DIEA 2025 9.707; este campo de casi 116 hectáreas 7.500; Uruguay DIEA 2025 4.178. El precio del campo es 74,6%, 59,5%, 46,4% y 22,7% menor que las primeras cuatro referencias, respectivamente. Los valores extranjeros son benchmarks ilustrativos, mientras DIEA informa promedios de operaciones. La tabla detalla fuentes, aptitud y contexto institucional; las calificaciones soberanas no garantizan la inversión y los derechos de exportación dependen del producto y la fecha.",
+      "response": "La comparativa internacional reúne seis referencias en USD/ha: EE.UU. Corn Belt 29.500; Australia 18.500; Argentina Zona Núcleo 14.000; Colonia DIEA 2025 9.707; este campo de casi 116 hectáreas 8.000; Uruguay DIEA 2025 4.178. El precio del campo es 72,9%, 56,8%, 42,9% y 17,6% menor que las primeras cuatro referencias, respectivamente. Los valores extranjeros son benchmarks ilustrativos, mientras DIEA informa promedios de operaciones. La tabla detalla fuentes, aptitud y contexto institucional; las calificaciones soberanas no garantizan la inversión y los derechos de exportación dependen del producto y la fecha.",
       "link": "international"
     },
     {
@@ -630,7 +630,7 @@ const FAQS = {
         "cuesta",
         "vale"
       ],
-      "response": "El precio total es de USD 862.500 por casi 116 hectáreas (115 ha y fracciones). USD 7.500/ha es el valor de referencia comercial; el precio unitario definitivo se calcula sobre la superficie catastral exacta. Se acepta financiación sujeta a acuerdo entre las partes."
+      "response": "El precio total es de USD 920.000 por casi 116 hectáreas (115 ha y fracciones). USD 8.000/ha es el valor de referencia comercial; el precio unitario definitivo se calcula sobre la superficie catastral exacta. Se acepta financiación sujeta a acuerdo entre las partes."
     },
     {
       "wholeWords": true,
@@ -1024,7 +1024,7 @@ const FAQS = {
         "easement",
         "compensation"
       ],
-      "response": "The calculator at inversores.html#calculadora combines annual income and land appreciation. It starts with USD 862,500, a 3.2% income yield and 6% appreciation as editable scenarios, without a guarantee. It calculates accumulated income without reinvestment, final land value and total gain, plus IRR from annual income and a final sale. Simple payback measures recovery through income alone; doubling total value includes land and accumulated income. Costs, taxes and vacancy are excluded.",
+      "response": "The calculator at inversores.html#calculadora combines annual income and land appreciation. It starts with USD 920,000, a 3.2% income yield and 6% appreciation as editable scenarios, without a guarantee. It calculates accumulated income without reinvestment, final land value and total gain, plus IRR from annual income and a final sale. Simple payback measures recovery through income alone; doubling total value includes land and accumulated income. Costs, taxes and vacancy are excluded.",
       "link": "calculator"
     },
     {
@@ -1167,7 +1167,7 @@ const FAQS = {
         "precios argentina",
         "arbitraje"
       ],
-      "response": "The comparison uses USD 29,500/ha as an illustrative benchmark for prime Corn Belt cropland (Iowa / Illinois), against USD 7,500/ha for this nearly 116-hectare farm in Colonia: a price 74.6% lower. The foreign benchmark is illustrative; USDA NASS provides official context with its own categories, dates and units. It is not an official average for the entire region or evidence of equivalent soils, yields or improvements. The table and sources compare prices, institutional context and export duties.",
+      "response": "The comparison uses USD 29,500/ha as an illustrative benchmark for prime Corn Belt cropland (Iowa / Illinois), against USD 8,000/ha for this nearly 116-hectare farm in Colonia: a price 72.9% lower. The foreign benchmark is illustrative; USDA NASS provides official context with its own categories, dates and units. It is not an official average for the entire region or evidence of equivalent soils, yields or improvements. The table and sources compare prices, institutional context and export duties.",
       "link": "international"
     },
     {
@@ -1175,7 +1175,7 @@ const FAQS = {
       "keywords": [
         "australian"
       ],
-      "response": "The illustrative Australian benchmark is USD 18,500/ha for prime farmland in Riverina and Western Districts (NSW / Victoria). The USD 7,500/ha reference for this nearly 116-hectare farm in Colonia is 59.5% lower. ABARES and Rural Bank provide market context with their own periods, categories and AUD values. The USD benchmark is illustrative, rather than a uniform official average or a valuation; irrigation, soils, infrastructure and exchange rates affect each transaction. The table also provides institutional context.",
+      "response": "The illustrative Australian benchmark is USD 18,500/ha for prime farmland in Riverina and Western Districts (NSW / Victoria). The USD 8,000/ha reference for this nearly 116-hectare farm in Colonia is 56.8% lower. ABARES and Rural Bank provide market context with their own periods, categories and AUD values. The USD benchmark is illustrative, rather than a uniform official average or a valuation; irrigation, soils, infrastructure and exchange rates affect each transaction. The table also provides institutional context.",
       "link": "international",
       "requireAnyKeywords": [
         "land",
@@ -1194,7 +1194,7 @@ const FAQS = {
         "nsw",
         "victoria"
       ],
-      "response": "The illustrative Australian benchmark is USD 18,500/ha for prime farmland in Riverina and Western Districts (NSW / Victoria). The USD 7,500/ha reference for this nearly 116-hectare farm in Colonia is 59.5% lower. ABARES and Rural Bank provide market context with their own periods, categories and AUD values. The USD benchmark is illustrative, rather than a uniform official average or a valuation; irrigation, soils, infrastructure and exchange rates affect each transaction. The table also provides institutional context.",
+      "response": "The illustrative Australian benchmark is USD 18,500/ha for prime farmland in Riverina and Western Districts (NSW / Victoria). The USD 8,000/ha reference for this nearly 116-hectare farm in Colonia is 56.8% lower. ABARES and Rural Bank provide market context with their own periods, categories and AUD values. The USD benchmark is illustrative, rather than a uniform official average or a valuation; irrigation, soils, infrastructure and exchange rates affect each transaction. The table also provides institutional context.",
       "link": "international"
     },
     {
@@ -1210,7 +1210,7 @@ const FAQS = {
         "pergamino",
         "venado tuerto"
       ],
-      "response": "The comparison uses USD 14,000/ha as an illustrative benchmark for the Humid Pampas / Core Zone (Pergamino / Venado Tuerto). The USD 7,500/ha reference for this nearly 116-hectare farm in Colonia is 46.4% lower. CAIR provides rural market context without establishing an official average for the whole zone. Compare land suitability, yields, improvements, sovereign risk and export duties by product and date; a historical 33% soybean duty does not automatically apply to every crop or to current regulations.",
+      "response": "The comparison uses USD 14,000/ha as an illustrative benchmark for the Humid Pampas / Core Zone (Pergamino / Venado Tuerto). The USD 8,000/ha reference for this nearly 116-hectare farm in Colonia is 42.9% lower. CAIR provides rural market context without establishing an official average for the whole zone. Compare land suitability, yields, improvements, sovereign risk and export duties by product and date; a historical 33% soybean duty does not automatically apply to every crop or to current regulations.",
       "link": "international"
     },
     {
@@ -1219,7 +1219,7 @@ const FAQS = {
         "colonia",
         "uruguay"
       ],
-      "response": "DIEA recorded an average of USD 9,707/ha for Colonia Department in 2025 and USD 4,178/ha nationally. This nearly 116-hectare farm in Tres Esquinas has a commercial reference of USD 7,500/ha: 22.7% below Colonia and 79.5% above the national average. The table also compares illustrative benchmarks for the US (USD 29,500/ha), Australia (USD 18,500/ha) and Argentina’s Core Zone (USD 14,000/ha). These are different productive settings; averages do not value this property.",
+      "response": "DIEA recorded an average of USD 9,707/ha for Colonia Department in 2025 and USD 4,178/ha nationally. This nearly 116-hectare farm in Tres Esquinas has a commercial reference of USD 8,000/ha: 17.6% below Colonia and 91.5% above the national average. The table also compares illustrative benchmarks for the US (USD 29,500/ha), Australia (USD 18,500/ha) and Argentina’s Core Zone (USD 14,000/ha). These are different productive settings; averages do not value this property.",
       "link": "international",
       "requireAnyKeywords": [
         "comparison",
@@ -1247,7 +1247,7 @@ const FAQS = {
         "export duties",
         "export taxes"
       ],
-      "response": "The international comparison includes six USD/ha references: US Corn Belt 29,500; Australia 18,500; Argentina Core Zone 14,000; Colonia DIEA 2025 9,707; this nearly 116-hectare farm 7,500; Uruguay DIEA 2025 4,178. The farm reference is 74.6%, 59.5%, 46.4% and 22.7% below the first four, respectively. Foreign values are illustrative benchmarks, while DIEA reports transaction averages. The table details sources, land suitability and institutional context; sovereign ratings do not guarantee an investment, and export duties depend on product and date.",
+      "response": "The international comparison includes six USD/ha references: US Corn Belt 29,500; Australia 18,500; Argentina Core Zone 14,000; Colonia DIEA 2025 9,707; this nearly 116-hectare farm 8,000; Uruguay DIEA 2025 4,178. The farm reference is 72.9%, 56.8%, 42.9% and 17.6% below the first four, respectively. Foreign values are illustrative benchmarks, while DIEA reports transaction averages. The table details sources, land suitability and institutional context; sovereign ratings do not guarantee an investment, and export duties depend on product and date.",
       "link": "international"
     },
     {
@@ -1360,7 +1360,7 @@ const FAQS = {
       "excludeKeywords": [
         "how much land"
       ],
-      "response": "The total price is USD 862,500 for nearly 116 hectares (115 ha plus fractional hectares). USD 7,500/ha is the commercial reference figure; the final unit price is calculated using the exact cadastral area. Owner financing terms can be discussed."
+      "response": "The total price is USD 920,000 for nearly 116 hectares (115 ha plus fractional hectares). USD 8,000/ha is the commercial reference figure; the final unit price is calculated using the exact cadastral area. Owner financing terms can be discussed."
     },
     {
       "wholeWords": true,
@@ -1701,7 +1701,7 @@ const FAQS = {
         "servidao",
         "indenizacao"
       ],
-      "response": "A calculadora em inversores.html#calculadora combina renda anual e valorização da terra. Começa com USD 862.500, renda de 3,2% e valorização de 6% como cenários editáveis, sem garantia. Calcula renda acumulada sem reinvestimento, valor final e ganho total, além da TIR com renda anual e venda final. O payback simples mede a recuperação apenas pelas rendas; duplicar o valor total inclui terra e rendas acumuladas. Não desconta custos, impostos nem vacância.",
+      "response": "A calculadora em inversores.html#calculadora combina renda anual e valorização da terra. Começa com USD 920.000, renda de 3,2% e valorização de 6% como cenários editáveis, sem garantia. Calcula renda acumulada sem reinvestimento, valor final e ganho total, além da TIR com renda anual e venda final. O payback simples mede a recuperação apenas pelas rendas; duplicar o valor total inclui terra e rendas acumuladas. Não desconta custos, impostos nem vacância.",
       "link": "calculator"
     },
     {
@@ -1845,7 +1845,7 @@ const FAQS = {
         "precios argentina",
         "arbitraje"
       ],
-      "response": "A comparação usa USD 29.500/ha como referência indicativa para terras agrícolas prime do Corn Belt (Iowa / Illinois), frente a USD 7.500/ha deste campo de quase 116 hectares em Colonia: preço 74,6% menor. O benchmark estrangeiro é ilustrativo; o USDA NASS fornece contexto oficial com categorias, datas e unidades próprias. Não representa uma média oficial de toda a região nem equivalência de solos, rendimentos ou benfeitorias. Consulte a tabela e as fontes para comparar preço, contexto institucional e direitos de exportação.",
+      "response": "A comparação usa USD 29.500/ha como referência indicativa para terras agrícolas prime do Corn Belt (Iowa / Illinois), frente a USD 8.000/ha deste campo de quase 116 hectares em Colonia: preço 72,9% menor. O benchmark estrangeiro é ilustrativo; o USDA NASS fornece contexto oficial com categorias, datas e unidades próprias. Não representa uma média oficial de toda a região nem equivalência de solos, rendimentos ou benfeitorias. Consulte a tabela e as fontes para comparar preço, contexto institucional e direitos de exportação.",
       "link": "international"
     },
     {
@@ -1856,7 +1856,7 @@ const FAQS = {
         "australianos",
         "australianas"
       ],
-      "response": "A referência indicativa australiana é USD 18.500/ha para terras prime de Riverina e Western Districts (NSW / Victoria). Os USD 7.500/ha deste campo de quase 116 hectares em Colonia representam preço 59,5% menor. ABARES e Rural Bank fornecem contexto de mercado com períodos, categorias e valores em AUD próprios. O benchmark em USD é ilustrativo, não uma média oficial homogênea nem uma avaliação; irrigação, solos, infraestrutura e câmbio influenciam cada operação. A tabela também apresenta o contexto institucional.",
+      "response": "A referência indicativa australiana é USD 18.500/ha para terras prime de Riverina e Western Districts (NSW / Victoria). Os USD 8.000/ha deste campo de quase 116 hectares em Colonia representam preço 56,8% menor. ABARES e Rural Bank fornecem contexto de mercado com períodos, categorias e valores em AUD próprios. O benchmark em USD é ilustrativo, não uma média oficial homogênea nem uma avaliação; irrigação, solos, infraestrutura e câmbio influenciam cada operação. A tabela também apresenta o contexto institucional.",
       "link": "international",
       "requireAnyKeywords": [
         "terra",
@@ -1876,7 +1876,7 @@ const FAQS = {
         "nsw",
         "victoria"
       ],
-      "response": "A referência indicativa australiana é USD 18.500/ha para terras prime de Riverina e Western Districts (NSW / Victoria). Os USD 7.500/ha deste campo de quase 116 hectares em Colonia representam preço 59,5% menor. ABARES e Rural Bank fornecem contexto de mercado com períodos, categorias e valores em AUD próprios. O benchmark em USD é ilustrativo, não uma média oficial homogênea nem uma avaliação; irrigação, solos, infraestrutura e câmbio influenciam cada operação. A tabela também apresenta o contexto institucional.",
+      "response": "A referência indicativa australiana é USD 18.500/ha para terras prime de Riverina e Western Districts (NSW / Victoria). Os USD 8.000/ha deste campo de quase 116 hectares em Colonia representam preço 56,8% menor. ABARES e Rural Bank fornecem contexto de mercado com períodos, categorias e valores em AUD próprios. O benchmark em USD é ilustrativo, não uma média oficial homogênea nem uma avaliação; irrigação, solos, infraestrutura e câmbio influenciam cada operação. A tabela também apresenta o contexto institucional.",
       "link": "international"
     },
     {
@@ -1890,7 +1890,7 @@ const FAQS = {
         "pergamino",
         "venado tuerto"
       ],
-      "response": "A comparação usa USD 14.000/ha como referência indicativa para o Pampa Úmido / Zona Núcleo (Pergamino / Venado Tuerto). Os USD 7.500/ha deste campo de quase 116 hectares em Colonia são 46,4% menores. A referência argentina é ilustrativa: a CAIR fornece contexto do mercado rural, sem comprovar uma média oficial de toda a zona. Compare aptidão, rendimentos, benfeitorias, risco soberano e direitos de exportação por produto e data; uma alíquota histórica de soja de 33% não se aplica automaticamente a todas as culturas nem às regras vigentes.",
+      "response": "A comparação usa USD 14.000/ha como referência indicativa para o Pampa Úmido / Zona Núcleo (Pergamino / Venado Tuerto). Os USD 8.000/ha deste campo de quase 116 hectares em Colonia são 42,9% menores. A referência argentina é ilustrativa: a CAIR fornece contexto do mercado rural, sem comprovar uma média oficial de toda a zona. Compare aptidão, rendimentos, benfeitorias, risco soberano e direitos de exportação por produto e data; uma alíquota histórica de soja de 33% não se aplica automaticamente a todas as culturas nem às regras vigentes.",
       "link": "international"
     },
     {
@@ -1900,7 +1900,7 @@ const FAQS = {
         "uruguai",
         "uruguay"
       ],
-      "response": "A DIEA registrou média de USD 9.707/ha no departamento de Colonia em 2025 e USD 4.178/ha no Uruguai. Este campo de quase 116 hectares em Tres Esquinas tem referência comercial de USD 7.500/ha: 22,7% abaixo de Colonia e 79,5% acima da média nacional. A tabela também compara referências ilustrativas dos EUA (USD 29.500/ha), Austrália (USD 18.500/ha) e Argentina Zona Núcleo (USD 14.000/ha). São contextos produtivos distintos; as médias não avaliam o imóvel.",
+      "response": "A DIEA registrou média de USD 9.707/ha no departamento de Colonia em 2025 e USD 4.178/ha no Uruguai. Este campo de quase 116 hectares em Tres Esquinas tem referência comercial de USD 8.000/ha: 17,6% abaixo de Colonia e 91,5% acima da média nacional. A tabela também compara referências ilustrativas dos EUA (USD 29.500/ha), Austrália (USD 18.500/ha) e Argentina Zona Núcleo (USD 14.000/ha). São contextos produtivos distintos; as médias não avaliam o imóvel.",
       "link": "international",
       "requireAnyKeywords": [
         "comparacao",
@@ -1934,7 +1934,7 @@ const FAQS = {
         "retencoes",
         "direitos de exportacao"
       ],
-      "response": "A comparação internacional reúne seis referências em USD/ha: EUA Corn Belt 29.500; Austrália 18.500; Argentina Zona Núcleo 14.000; Colonia DIEA 2025 9.707; este campo de quase 116 hectares 7.500; Uruguai DIEA 2025 4.178. O preço do campo é 74,6%, 59,5%, 46,4% e 22,7% menor que as quatro primeiras referências, respectivamente. Os valores estrangeiros são benchmarks ilustrativos, enquanto a DIEA informa médias de transações. A tabela detalha fontes, aptidão e contexto institucional; as classificações soberanas não garantem o investimento e os direitos de exportação dependem do produto e da data.",
+      "response": "A comparação internacional reúne seis referências em USD/ha: EUA Corn Belt 29.500; Austrália 18.500; Argentina Zona Núcleo 14.000; Colonia DIEA 2025 9.707; este campo de quase 116 hectares 8.000; Uruguai DIEA 2025 4.178. O preço do campo é 72,9%, 56,8%, 42,9% e 17,6% menor que as quatro primeiras referências, respectivamente. Os valores estrangeiros são benchmarks ilustrativos, enquanto a DIEA informa médias de transações. A tabela detalha fontes, aptidão e contexto institucional; as classificações soberanas não garantem o investimento e os direitos de exportação dependem do produto e da data.",
       "link": "international"
     },
     {
@@ -2048,7 +2048,7 @@ const FAQS = {
         "valor",
         "quanto"
       ],
-      "response": "O preço total é de USD 862.500 por quase 116 hectares (115 ha e frações). USD 7.500/ha é o valor de referência comercial; o preço unitário definitivo é calculado sobre a área cadastral exata. Aceita financiamento sob condições a combinar."
+      "response": "O preço total é de USD 920.000 por quase 116 hectares (115 ha e frações). USD 8.000/ha é o valor de referência comercial; o preço unitário definitivo é calculado sobre a área cadastral exata. Aceita financiamento sob condições a combinar."
     },
     {
       "wholeWords": true,
@@ -2298,7 +2298,7 @@ const FAQS = {
         "payback",
         "翻倍"
       ],
-      "response": "回报计算器结合年度收入与土地增值。默认总价862,500美元，年收入率3.2%、年增值率6%，均为可编辑情景，非保证。累计收入不再投资；IRR 假设年末收取收入并在期末出售土地。简单回收期仅靠租金；翻倍指标包含土地价值及累计收入。未扣除交易成本、税款或空置。",
+      "response": "回报计算器结合年度收入与土地增值。默认总价920,000美元，年收入率3.2%、年增值率6%，均为可编辑情景，非保证。累计收入不再投资；IRR 假设年末收取收入并在期末出售土地。简单回收期仅靠租金；翻倍指标包含土地价值及累计收入。未扣除交易成本、税款或空置。",
       "link": "calculator"
     },
     {
@@ -2389,7 +2389,7 @@ const FAQS = {
         "precios argentina",
         "arbitraje"
       ],
-      "response": "国际比较采用美国玉米带优质农地每公顷29,500美元的示例参考，本地块参考每公顷7,500美元，低74.6%。这一示例不是整个地区的官方均价，也不代表土壤、单产或设施相同。USDA NASS 提供不同分类、时期及单位的官方背景，须结合来源审慎比较。",
+      "response": "国际比较采用美国玉米带优质农地每公顷29,500美元的示例参考，本地块参考每公顷8,000美元，低72.9%。这一示例不是整个地区的官方均价，也不代表土壤、单产或设施相同。USDA NASS 提供不同分类、时期及单位的官方背景，须结合来源审慎比较。",
       "link": "international"
     },
     {
@@ -2400,7 +2400,7 @@ const FAQS = {
         "western districts",
         "victoria"
       ],
-      "response": "澳大利亚 Riverina／Western Districts 优质农地采用每公顷18,500美元的示例参考，比较本地块7,500美元低59.5%。示例并非 ABARES 或 Rural Bank 对这些地区发布的美元均价。Rural Bank 原始数据为澳元，未作美元换算；土壤、灌溉、生产及流动性不假设相同。",
+      "response": "澳大利亚 Riverina／Western Districts 优质农地采用每公顷18,500美元的示例参考，比较本地块8,000美元低56.8%。示例并非 ABARES 或 Rural Bank 对这些地区发布的美元均价。Rural Bank 原始数据为澳元，未作美元换算；土壤、灌溉、生产及流动性不假设相同。",
       "link": "international"
     },
     {
@@ -2411,7 +2411,7 @@ const FAQS = {
         "pergamino",
         "venado tuerto"
       ],
-      "response": "阿根廷核心产区采用每公顷14,000美元示例，取自 CAIR 2022年13,500—15,000美元历史区间；本地块7,500美元低46.4%，不是预期收益。阿根廷大豆出口税33%为历史值，第877/2025号法令定为24%，副产品22.5%；筹划交易时须复核税率。",
+      "response": "阿根廷核心产区采用每公顷14,000美元示例，取自 CAIR 2022年13,500—15,000美元历史区间；本地块8,000美元低42.9%，不是预期收益。阿根廷大豆出口税33%为历史值，第877/2025号法令定为24%，副产品22.5%；筹划交易时须复核税率。",
       "link": "international"
     },
     {
@@ -2425,7 +2425,7 @@ const FAQS = {
         "出口税",
         "标普"
       ],
-      "response": "比较汇集六个每公顷美元参考：美国29,500、澳大利亚18,500、阿根廷14,000（均为示例），DIEA 2025年 Colonia 均价9,707及乌拉圭4,178，以及本地块参考报价7,500。来源、时期及质量不同，价差不是收益。评级衡量主权信用风险，不认证土地产权；0%一般谷物出口税不表示没有其他税费。",
+      "response": "比较汇集六个每公顷美元参考：美国29,500、澳大利亚18,500、阿根廷14,000（均为示例），DIEA 2025年 Colonia 均价9,707及乌拉圭4,178，以及本地块参考报价8,000。来源、时期及质量不同，价差不是收益。评级衡量主权信用风险，不认证土地产权；0%一般谷物出口税不表示没有其他税费。",
       "link": "international"
     },
     {
@@ -2441,7 +2441,7 @@ const FAQS = {
         "土地价值走势",
         "历史土地价格"
       ],
-      "response": "DIEA／MGAP 全国土地均价由2000年448美元／公顷升至2025年4,178美元／公顷；Colonia 2025年均价为9,707美元／公顷。2000—2025年全国复合年增长率约9.34%，2015—2025年约1.55%，期间选择会改变结果。历史不是未来保证，图表里程碑不包含每年数据，本地块7,500美元／公顷为报价参考而非估值。"
+      "response": "DIEA／MGAP 全国土地均价由2000年448美元／公顷升至2025年4,178美元／公顷；Colonia 2025年均价为9,707美元／公顷。2000—2025年全国复合年增长率约9.34%，2015—2025年约1.55%，期间选择会改变结果。历史不是未来保证，图表里程碑不包含每年数据，本地块8,000美元／公顷为报价参考而非估值。"
     },
     {
       "keywords": [
@@ -2495,7 +2495,7 @@ const FAQS = {
         "成本",
         "总价"
       ],
-      "response": "总价为862,500美元，面积115公顷余，接近116公顷。每公顷7,500美元仅为商业参考，最终单价取决于准确测绘面积及协议。可直接向业主洽谈交易和融资条件。"
+      "response": "总价为920,000美元，面积115公顷余，接近116公顷。每公顷8,000美元仅为商业参考，最终单价取决于准确测绘面积及协议。可直接向业主洽谈交易和融资条件。"
     },
     {
       "keywords": [
@@ -2593,7 +2593,7 @@ const FAQS = {
         "乌拉圭",
         "uruguay"
       ],
-      "response": "DIEA 2025年 Colonia 省农村土地平均成交价为9,707美元／公顷，全国为4,178美元／公顷。本地块参考报价7,500美元／公顷，比 Colonia 均价低22.7%，但高于全国均价。土壤、用途、设施和时期不同，这不是本地块估值或收益预测。",
+      "response": "DIEA 2025年 Colonia 省农村土地平均成交价为9,707美元／公顷，全国为4,178美元／公顷。本地块参考报价8,000美元／公顷，比 Colonia 均价低17.6%，但高于全国均价。土壤、用途、设施和时期不同，这不是本地块估值或收益预测。",
       "link": "international"
     }
   ],
@@ -2788,7 +2788,7 @@ const FAQS = {
         "投資収益",
         "2倍"
       ],
-      "response": "計算ツールは年間収入と土地価格の上昇を組み合わせます。初期値は購入価格USD 862,500、年間収入率3.2%、値上がり率6%で、保証のない調整可能な仮定です。再投資しない累積収入、期末土地価値、総利益、年末収入と最終売却によるIRRを計算します。単純回収期間は賃料のみ、2倍になる期間は土地価値と累積収入を含みます。費用、税金、未稼働期間は控除していません。",
+      "response": "計算ツールは年間収入と土地価格の上昇を組み合わせます。初期値は購入価格USD 920,000、年間収入率3.2%、値上がり率6%で、保証のない調整可能な仮定です。再投資しない累積収入、期末土地価値、総利益、年末収入と最終売却によるIRRを計算します。単純回収期間は賃料のみ、2倍になる期間は土地価値と累積収入を含みます。費用、税金、未稼働期間は控除していません。",
       "link": "calculator"
     },
     {
@@ -2823,7 +2823,7 @@ const FAQS = {
         "precios argentina",
         "arbitraje"
       ],
-      "response": "国際比較では、米国コーンベルトの優良耕地にUSD 29,500/haの例示値を使用し、本物件の参考価格USD 7,500/haは74.6%低い水準です。外国の参考値は公的地域平均や鑑定価格ではありません。USDA NASSの区分、年度、単位とは区別し、土壌・収量・設備が同等と仮定していません。",
+      "response": "国際比較では、米国コーンベルトの優良耕地にUSD 29,500/haの例示値を使用し、本物件の参考価格USD 8,000/haは72.9%低い水準です。外国の参考値は公的地域平均や鑑定価格ではありません。USDA NASSの区分、年度、単位とは区別し、土壌・収量・設備が同等と仮定していません。",
       "link": "international"
     },
     {
@@ -2833,7 +2833,7 @@ const FAQS = {
         "リバリナ",
         "ビクトリア"
       ],
-      "response": "オーストラリアの比較値USD 18,500/haは、RiverinaとWestern Districtsの優良農地を想定した例示値です。本物件の参考価格は59.5%低い水準ですが、公式平均ではありません。Rural Bankの報告書は豪ドル建てであり、その数値を米ドルとして扱っていません。土壌、灌漑、用途、年度の違いを確認してください。",
+      "response": "オーストラリアの比較値USD 18,500/haは、RiverinaとWestern Districtsの優良農地を想定した例示値です。本物件の参考価格は56.8%低い水準ですが、公式平均ではありません。Rural Bankの報告書は豪ドル建てであり、その数値を米ドルとして扱っていません。土壌、灌漑、用途、年度の違いを確認してください。",
       "link": "international"
     },
     {
@@ -2844,7 +2844,7 @@ const FAQS = {
         "pergamino",
         "venado"
       ],
-      "response": "アルゼンチン中核地帯のUSD 14,000/haは、CAIRが2022年に示したUSD 13,500～15,000/haの範囲内の例示値です。現在の平均ではありません。本物件の参考価格は46.4%低い水準です。大豆輸出税33%は過去の税率で、政令877/2025号では大豆24%、副産物22.5%とされています。取引時の制度確認が必要です。",
+      "response": "アルゼンチン中核地帯のUSD 14,000/haは、CAIRが2022年に示したUSD 13,500～15,000/haの範囲内の例示値です。現在の平均ではありません。本物件の参考価格は42.9%低い水準です。大豆輸出税33%は過去の税率で、政令877/2025号では大豆24%、副産物22.5%とされています。取引時の制度確認が必要です。",
       "link": "international"
     },
     {
@@ -2854,7 +2854,7 @@ const FAQS = {
         "外国の農地",
         "農地比較"
       ],
-      "response": "六つの参考価格は、米国コーンベルトUSD 29,500/ha、オーストラリア18,500、アルゼンチン中核地帯14,000、DIEAのコロニア2025年平均9,707、本物件7,500、ウルグアイ全国平均4,178です。外国の値は例示、DIEAは取引平均です。価格差は利益予測ではなく、格付けも不動産収益や所有権を保証しません。",
+      "response": "六つの参考価格は、米国コーンベルトUSD 29,500/ha、オーストラリア18,500、アルゼンチン中核地帯14,000、DIEAのコロニア2025年平均9,707、本物件8,000、ウルグアイ全国平均4,178です。外国の値は例示、DIEAは取引平均です。価格差は利益予測ではなく、格付けも不動産収益や所有権を保証しません。",
       "link": "international"
     },
     {
@@ -2878,7 +2878,7 @@ const FAQS = {
         "土地価格の推移",
         "diea"
       ],
-      "response": "DIEAの2000～2025年の選択観測値で、コロニアと全国平均の農村土地取引価格を比較できます。2025年はコロニアUSD 9,707/ha、全国USD 4,178/haです。各年の全データや予測ではなく、名目米ドル建てです。本物件のUSD 7,500/haは売出参考価格であり、過去価格や鑑定評価ではありません。"
+      "response": "DIEAの2000～2025年の選択観測値で、コロニアと全国平均の農村土地取引価格を比較できます。2025年はコロニアUSD 9,707/ha、全国USD 4,178/haです。各年の全データや予測ではなく、名目米ドル建てです。本物件のUSD 8,000/haは売出参考価格であり、過去価格や鑑定評価ではありません。"
     },
     {
       "keywords": [
@@ -2999,7 +2999,7 @@ const FAQS = {
         "購入費",
         "地価"
       ],
-      "response": "売出総額はUSD 862,500です。1ヘクタール当たりの参考価格はUSD 7,500ですが、土地は115 ha余り、約116 haのため、最終的な単価は正確な測量面積で確定します。取引費用や税金は別途確認してください。"
+      "response": "売出総額はUSD 920,000です。1ヘクタール当たりの参考価格はUSD 8,000ですが、土地は115 ha余り、約116 haのため、最終的な単価は正確な測量面積で確定します。取引費用や税金は別途確認してください。"
     },
     {
       "keywords": [
@@ -3246,7 +3246,7 @@ const FAQS = {
         "두 배",
         "수익"
       ],
-      "response": "계산기는 연간 수입과 토지가치 상승을 결합합니다. 기본값은 매입가격 USD 862,500, 연간 수익률 3.2%, 가치 상승률 6%이며 모두 보장 없는 조정 가능한 가정입니다. 수입은 재투자하지 않습니다. IRR은 연말 수입과 최종 매각을 반영하고, 단순 회수기간은 수입만으로 계산합니다. 토지가치와 누적 수입을 합해 두 배 도달기간을 계산하며 비용·세금·공실은 차감하지 않습니다.",
+      "response": "계산기는 연간 수입과 토지가치 상승을 결합합니다. 기본값은 매입가격 USD 920,000, 연간 수익률 3.2%, 가치 상승률 6%이며 모두 보장 없는 조정 가능한 가정입니다. 수입은 재투자하지 않습니다. IRR은 연말 수입과 최종 매각을 반영하고, 단순 회수기간은 수입만으로 계산합니다. 토지가치와 누적 수입을 합해 두 배 도달기간을 계산하며 비용·세금·공실은 차감하지 않습니다.",
       "excludeKeywords": [
         "광업",
         "광물",
@@ -3331,7 +3331,7 @@ const FAQS = {
         "precios argentina",
         "arbitraje"
       ],
-      "response": "미국 콘벨트 우량 농지의 예시 참고가격은 USD 29,500/ha이며, 본 토지의 참고가격 USD 7,500/ha보다 높습니다. 본 토지 가격은 이 기준보다 74.6% 낮습니다. USDA 공식 통계의 지역 평균과 동일한 수치가 아니며 토양·수확량·시설의 동등성을 가정하지 않습니다. USDA NASS 2025에 따르면 아이오와와 일리노이의 평균 경작지 가격은 각각 USD 10,300/acre와 USD 9,850/acre로, 약 USD 25,452/ha와 USD 24,340/ha에 해당합니다. 환산: 1acre = 0.40468564224ha. USD 29,500/ha는 이 주 평균보다 높은 우량 농지 예시 시나리오입니다.",
+      "response": "미국 콘벨트 우량 농지의 예시 참고가격은 USD 29,500/ha이며, 본 토지의 참고가격 USD 8,000/ha보다 높습니다. 본 토지 가격은 이 기준보다 72.9% 낮습니다. USDA 공식 통계의 지역 평균과 동일한 수치가 아니며 토양·수확량·시설의 동등성을 가정하지 않습니다. USDA NASS 2025에 따르면 아이오와와 일리노이의 평균 경작지 가격은 각각 USD 10,300/acre와 USD 9,850/acre로, 약 USD 25,452/ha와 USD 24,340/ha에 해당합니다. 환산: 1acre = 0.40468564224ha. USD 29,500/ha는 이 주 평균보다 높은 우량 농지 예시 시나리오입니다.",
       "link": "international"
     },
     {
@@ -3343,7 +3343,7 @@ const FAQS = {
         "australia",
         "western districts"
       ],
-      "response": "호주 우량 농지의 예시 참고가격은 USD 18,500/ha이며, 본 토지의 USD 7,500/ha보다 높습니다. 본 토지 가격은 이 기준보다 59.5% 낮습니다. 2024년 거래를 다룬 Rural Bank / Bendigo Bank의 2025년 보고서는 Riverina Murray의 중앙값을 AUD 9,704/ha, 빅토리아 South West를 AUD 18,403/ha로 제시합니다. 이는 USD가 아닌 호주달러이며 본 비교에서는 환산하지 않습니다. USD 18,500/ha 시나리오는 해당 보고서의 수치로 제시되지 않습니다. ABARES는 농업 부문의 배경자료를 제공하며 해당 지역을 감정하지 않습니다.",
+      "response": "호주 우량 농지의 예시 참고가격은 USD 18,500/ha이며, 본 토지의 USD 8,000/ha보다 높습니다. 본 토지 가격은 이 기준보다 56.8% 낮습니다. 2024년 거래를 다룬 Rural Bank / Bendigo Bank의 2025년 보고서는 Riverina Murray의 중앙값을 AUD 9,704/ha, 빅토리아 South West를 AUD 18,403/ha로 제시합니다. 이는 USD가 아닌 호주달러이며 본 비교에서는 환산하지 않습니다. USD 18,500/ha 시나리오는 해당 보고서의 수치로 제시되지 않습니다. ABARES는 농업 부문의 배경자료를 제공하며 해당 지역을 감정하지 않습니다.",
       "link": "international"
     },
     {
@@ -3371,7 +3371,7 @@ const FAQS = {
         "수출관세",
         "비교"
       ],
-      "response": "여섯 가지 참고가격(USD/ha)은 미국 콘벨트 29,500, 호주 18,500, 아르헨티나 14,000, 콜로니아 DIEA 2025 평균 9,707, 본 토지 7,500, 우루과이 DIEA 2025 평균 4,178입니다. 외국 가격은 예시 기준이며 DIEA는 실제 거래 평균입니다. 서로 다른 토양·기간·통화·대상 범위를 고려해야 합니다. S&P 외화표시 국가채무 등급: 미국 AA+, 호주 AAA, 우루과이 BBB+, 아르헨티나 B−. 연결된 출처를 2026년 11월 1일 확인한 기준입니다. 국가신용위험을 측정하는 지표이며 소유권·토지 유동성·수익을 보장하지 않습니다.",
+      "response": "여섯 가지 참고가격(USD/ha)은 미국 콘벨트 29,500, 호주 18,500, 아르헨티나 14,000, 콜로니아 DIEA 2025 평균 9,707, 본 토지 8,000, 우루과이 DIEA 2025 평균 4,178입니다. 외국 가격은 예시 기준이며 DIEA는 실제 거래 평균입니다. 서로 다른 토양·기간·통화·대상 범위를 고려해야 합니다. S&P 외화표시 국가채무 등급: 미국 AA+, 호주 AAA, 우루과이 BBB+, 아르헨티나 B−. 연결된 출처를 2026년 11월 1일 확인한 기준입니다. 국가신용위험을 측정하는 지표이며 소유권·토지 유동성·수익을 보장하지 않습니다.",
       "link": "international"
     },
     {
@@ -3455,7 +3455,7 @@ const FAQS = {
         "총액",
         "비용"
       ],
-      "response": "총 매각가격은 USD 862,500이며 면적은 115ha를 조금 넘는 약 116헥타르입니다. USD 7,500/ha는 거래 참고가격이고, 최종 단위가격은 정확한 지적 면적으로 산정합니다. 분할 지급은 소유주와 조건 협의가 필요합니다."
+      "response": "총 매각가격은 USD 920,000이며 면적은 115ha를 조금 넘는 약 116헥타르입니다. USD 8,000/ha는 거래 참고가격이고, 최종 단위가격은 정확한 지적 면적으로 산정합니다. 분할 지급은 소유주와 조건 협의가 필요합니다."
     },
     {
       "keywords": [
@@ -3572,6 +3572,11 @@ function getAssistantEntry(message, lang = 'es') {
   const words = ` ${norm.replace(/[^\p{L}\p{N}]+/gu, ' ').trim()} `;
   const matchesKeyword = (keyword, wholeWords) => {
     const key = normalizeAssistantText(keyword);
+    // Preserve explicit plus-prefixed/suffixed brand tokens like "+colonia" / "colonia+" so bare "colonia" never hijacks wind FAQ.
+    if (key.includes('+')) {
+      const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`(^|[^\\p{L}\\p{N}+])${escaped}(?=$|[^\\p{L}\\p{N}+])`, 'u').test(norm);
+    }
     // CJK queries commonly omit spaces; Korean particles attach to the noun.
     const native = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(key);
     const keyWords = key.replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -3600,7 +3605,7 @@ const ASSISTANT_LINKS = Object.freeze({
   calculator: '#calculadora', markets: '#mercados', international: '#land-panel-international',
   technology: '#campus', technologyEnergy: '#energia', technologyWater: '#agua',
   technologyConnectivity: '#conectividad', technologyRegime: '#regimen', freezones: '#zonas-francas',
-  subdivision: '#simulador', subdivisionPlanning: '#ordenamiento'
+  subdivision: '#simulador', subdivisionPlanning: '#ordenamiento', eolic: ''
 });
 const ASSISTANT_LINK_LABELS = Object.freeze({
   "es": {

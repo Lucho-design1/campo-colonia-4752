@@ -21,8 +21,8 @@ Si un dato falta, escribir "a confirmar con el propietario".
 | Superficie | 115 ha |
 | Ubicación | Paraje Tres Esquinas, departamento de Colonia, aprox. 18 km de la ciudad de Rosario |
 | Padrones catastrales | Padrón 372 (predio mayor) y Padrón 371 (incluido dentro del 372) |
-| Precio por hectárea | USD 7.500 |
-| Precio total | USD 862.500 |
+| Precio por hectárea | USD 8.000 |
+| Precio total | USD 920.000 |
 | Comisión que figura en el anuncio | 3% + IVA (corresponde a la operación vía CamposOnline) |
 | Aptitud | Agrícola-ganadera |
 | Índice CONEAT promedio | 97 |
@@ -52,7 +52,7 @@ Bosque natural · Embarcadero · Tajamar/es · Turístico-agrícola · Turístic
   ofrecer el campo a otro precio).
 
 ## Reglas de comunicación
-- Precio único y coherente en todos los canales: USD 862.500 (USD 7.500/ha).
+- Precio único y coherente en todos los canales: USD 920.000 (USD 8.000/ha).
 - No prometer rentabilidades. Si se menciona la renta del arrendamiento, usar solo
   cifras confirmadas por el propietario.
 - No ofrecer tokens ni participaciones fraccionadas al público. La tokenización es

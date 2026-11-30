@@ -1,6 +1,6 @@
 # 🌍 Estrategia y Plantillas de Oferta Global: Inversores e Inmobiliarias Internacionales
 ### Establecimiento Rural: 115 ha en Colonia, Uruguay (Padrones 371 y 372)
-**Valuación:** USD 862.500 (USD 7.500 / ha) | **CONEAT:** 97 | **Con Renta Activa**  
+**Valuación:** USD 920.000 (USD 8.000 / ha) | **CONEAT:** 97 | **Con Renta Activa**  
 **Sitio Web Oficial:** https://fastidious-klepon-6ab494.netlify.app  
 **Dossier PDF en línea:** https://fastidious-klepon-6ab494.netlify.app/FICHA_TECNICA_CAMPO_COLONIA_115HA.pdf  
 **Contacto Directo:** Luciano Benech (+598 99 904 884 · lucianobenech@gmail.com)
@@ -50,7 +50,7 @@ Datos clave del establecimiento (Padrones 371 y 372):
 • Suelos: Índice CONEAT promedio 97 (103,71 ha Grupo 5.02b y 10,29 ha Grupo 5.5 de tierras negras profundas).
 • Renta en dólares: El campo se encuentra actualmente arrendado a productor de la zona, generando flujo de fondos activo inmediato.
 • Seguridad y Régimen Fiscal: Uruguay ostenta la calificación de Grado de Inversión (Investment Grade), libre convertibilidad de moneda, sin cepos cambiarios y sin retenciones a las exportaciones agrícolas.
-• Precio: USD 862.500 (USD 7.500 / ha). Aceptamos evaluar condiciones de financiación privada.
+• Precio: USD 920.000 (USD 8.000 / ha). Aceptamos evaluar condiciones de financiación privada.
 
 Puede recorrer la galería de fotos, el mapa de ubicación y la tesis de inversión en el sitio oficial:
 👉 https://fastidious-klepon-6ab494.netlify.app
@@ -83,7 +83,7 @@ Destaques da Propriedade (Cadastros/Padrones 371 e 372):
 • Qualidade do Solo: Índice CONEAT médio de 97 (103,71 ha Grupo 5.02b e 10,29 ha Grupo 5.5 de terras pretas férteis).
 • Renda Ativa em Dólares: Propriedade atualmente arrendada, proporcionando retorno produtivo imediato desde a escritura.
 • Segurança Jurídica: O Uruguai possui grau de investimento (Investment Grade), sem retenções sobre exportações agropecuárias, livre conversibilidade cambial e igualdade jurídica total para investidores brasileiros (Lei 18.092).
-• Preço: USD 862.500 (USD 7.500 / ha). Aceita propostas de financiamento direto.
+• Preço: USD 920.000 (USD 8.000 / ha). Aceita propostas de financiamento direto.
 
 Apresentação completa com fotos, mapa e dossiê:
 👉 https://fastidious-klepon-6ab494.netlify.app
@@ -116,7 +116,7 @@ Executive Investment Highlights (Cadastral Cadastres 371 & 372):
 • Immediate Cash-Flow: Currently under an active agricultural lease to an established local farmer, delivering immediate, passive cash flow in US Dollars.
 • Macroeconomic & Legal Superiority: Uruguay holds the highest Sovereign Investment Grade credit rating in South America, robust rule of law, zero capital controls, no currency repatriation limits, and 100% legal parity for international foreign buyers (under Law 18,092).
 • Water Resources: Permanent natural fresh water streams, reservoirs, and 91% forestry suitability ranking.
-• Price: USD 862,500 (USD 7,500 / hectare | approx. USD 3,037 / acre). Owner financing terms may be evaluated.
+• Price: USD 920,000 (USD 8,000 / hectare | approx. USD 3,037 / acre). Owner financing terms may be evaluated.
 
 Comprehensive property presentation, interactive map, and photographs:
 👉 https://fastidious-klepon-6ab494.netlify.app

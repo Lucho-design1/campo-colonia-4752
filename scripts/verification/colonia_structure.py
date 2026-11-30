@@ -24,7 +24,7 @@ class Balance(HTMLParser):
   if tag not in {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}: self.stack.append(tag)
  def handle_endtag(self,tag):
   check(bool(self.stack) and self.stack[-1]==tag,'balanced '+tag+' after '+str(self.stack[-3:]));self.stack.pop()
-pages={n:BeautifulSoup((root/n).read_text(),'html.parser') for n in ['index.html','inversores.html','mineria.html','tecnologia.html','fraccionamiento.html']}
+pages={n:BeautifulSoup((root/n).read_text(),'html.parser') for n in ['index.html','inversores.html','eolico.html','tecnologia.html','fraccionamiento.html']}
 bindings={'data-i18n':None,'data-i18n-placeholder':'placeholder','data-i18n-aria-label':'aria-label','data-i18n-content':'content','data-i18n-title':'title','data-i18n-alt':'alt','data-i18n-query':'data-query','data-i18n-value':'value'}
 def fixture(node):
  return {'tag':node.name,'attrs':{k:' '.join(v) if isinstance(v,list) else v for k,v in node.attrs.items()},'children':[fixture(n) if isinstance(n,Tag) else str(n) for n in node.children if isinstance(n,(Tag,NavigableString))]}
@@ -46,7 +46,7 @@ for name,soup in pages.items():
   target=root/unquote(parsed.path or name);check(target.is_file(),name+' local asset '+uri)
   if parsed.fragment and target.name in pages: check(pages[target.name].find(id=parsed.fragment),name+' local fragment '+uri)
  for details in soup.select('details'): check(details.find('summary',recursive=False),name+' disclosure summary')
- nav=soup.select('.nav-links a');check([n['href'] for n in nav]==['index.html','inversores.html','fraccionamiento.html','mineria.html','tecnologia.html','index.html#contacto'],name+' nav parity')
+ nav=soup.select('.nav-links a');base=['index.html','inversores.html','fraccionamiento.html','eolico.html','tecnologia.html','index.html#contacto'];hrefs=[n['href'] for n in nav];check(hrefs==base or (name=='index.html' and hrefs==['index.html','#comparativa-internacional']+base[1:]),name+' nav parity')
  check(len(soup.select('.nav-links [aria-current="page"]'))==1,name+' current page')
  check(soup.select_one('.nav-links [aria-current="page"]')['href']==name,name+' current page route')
  for n in soup.select('img'): check(n.has_attr('alt'),name+' image alt')
@@ -56,14 +56,13 @@ home,hub,report,technology,subdivision=pages.values()
 check(not home.select('#land-price-chart,#calculadora,#market-charts'), 'home keeps analysis separate')
 check(home.select_one('#inversion a')['href']=='inversores.html','executive hub CTA')
 check(len(home.select('.gallery-item'))==10,'all original photographs retained')
-for s in ['Tres Esquinas','371','372','Arroyo Colla','Montes del Plata','862.500','7.500']:check(s in home.get_text(), 'property identity '+s)
-check(report.select_one('.mining-legal'),'mining report retained')
-check(len(report.select('.mining-card'))==3,'mining sections retained')
+for s in ['Tres Esquinas','371','372','Arroyo Colla','Montes del Plata','920.000','8.000']:check(s in home.get_text(), 'property identity '+s)
+check(report.select_one('#eolic-legal-title'),'eolic legal section present')
 data=json.loads(hub.select_one('#land-price-data').string)
 expected=[(2000,448,599),(2005,725,1170),(2010,2633,4294),(2015,3584,7047),(2020,3295,5291),(2025,4178,9707)]
 check([(r['year'],r['national'],r['colonia']) for r in data]==expected,'DIEA unchanged observations')
 for row,values in zip(hub.select('.market-data-table tbody tr'),expected):check(tuple(int(n.get_text().replace(' ','')) for n in row.select('th,td'))==values,'DIEA table matches SVG')
-for key,minv,maxv,default in [('price','1000','100000000','862500'),('rentPercent','2.5','5','3.2'),('appreciationPercent','3','8','6')]:
+for key,minv,maxv,default in [('price','1000','100000000','920000'),('rentPercent','2.5','5','3.2'),('appreciationPercent','3','8','6')]:
  n=hub.select_one('[data-calc-input="'+key+'"]');check((n['min'],n['max'],n['value'])==(minv,maxv,default),'calculator defaults '+key)
 check([n['value'] for n in hub.select('#calc-years option')]==['5','10','15','20'],'horizons')
 check(round(((4178/448)**(1/25)-1)*100,2)==9.34,'long term CAGR')
@@ -73,7 +72,7 @@ for section_id in ['energia','agua','conectividad','regimen']:
 check(technology.select_one('script[src="js/assistant.js"]'), 'technology assistant loaded')
 check(technology.select_one('script[src="js/site.js"]'), 'technology translations loaded')
 check(any(n['href']=='tecnologia.html' for n in home.select('main a[data-language-link]')), 'home technology CTA')
-expected_regions={'us':29500,'au':18500,'ar':14000,'colonia':9707,'property':7500,'uruguay':4178}
+expected_regions={'us':29500,'au':18500,'ar':14000,'colonia':9707,'property':8000,'uruguay':4178}
 tabs=hub.select('#land-chart-tabs [role="tab"]')
 check(len(tabs)==2,'two land views')
 for tab in tabs:
@@ -100,15 +99,16 @@ check(any('nass.usda.gov' in n['href'] for n in hub.select('#land-panel-internat
 check(any('ruralbank' in n['href'] or 'bendigobank' in n['href'] or 'agriculture.gov.au' in n['href'] for n in hub.select('#land-panel-international a[href]')),'Australian primary citation')
 check(any('cair' in n['href'].lower() for n in hub.select('#land-panel-international a[href]')),'CAIR primary citation')
 check(any('gub.uy' in n['href'] for n in hub.select('#land-panel-international a[href]')),'Uruguay primary citation')
-for ref, expected in [(29500,74.6),(18500,59.5),(14000,46.4),(9707,22.7)]:check(round((1-7500/ref)*100,1)==expected,'discount formula '+str(ref))
+for ref, expected in [(29500,72.9),(18500,56.8),(14000,42.9),(9707,17.6)]:check(round((1-8000/ref)*100,1)==expected,'discount formula '+str(ref))
 
 langs=['es','en','pt','zh','ja','ko']
 check(list(dicts)==langs,'six complete dictionaries in expected order')
 for lang in langs:
  baseline=json.loads(Path('scripts/verification/fixtures/colonia_original_translation_keys.json').read_text())
  check(len(baseline)==469,lang+' original baseline includes 469 distinct keys')
- check(set(baseline)<=set(dicts[lang]),lang+' all 469 original keys retained')
- check(len(dicts[lang])>469,lang+' subdivision keys extend original catalog')
+ retained=[k for k in baseline if not k.startswith('mining_')]  # mining page intentionally replaced by wind-energy page
+ check(set(retained)<=set(dicts[lang]),lang+' all non-mining original keys retained')
+ check(len(dicts[lang])>len(retained),lang+' new keys extend original catalog')
  check('15.921' in dicts[lang]['fz_intro'] and '19.566' in dicts[lang]['fz_intro'],lang+' both statutes explicit')
  for key in ['fz_land_text','fz_scope','fz_application_text','fz_ecosystem_note']:
   check(len(dicts[lang][key])>20,lang+' substantive qualified free-zone explanation '+key)

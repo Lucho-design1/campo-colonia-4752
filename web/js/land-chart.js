@@ -16,7 +16,7 @@
   "es": {
     "chart_national": "Uruguay · promedio nacional",
     "chart_colonia": "Colonia",
-    "chart_offer": "Este campo · USD 7.500/ha",
+    "chart_offer": "Este campo · USD 8.000/ha",
     "chart_estimate": "aproximación orientativa",
     "chart_aria": "Evolución del precio de la tierra en Colonia y Uruguay, en dólares por hectárea",
     "chart_unit": "USD / ha"
@@ -24,7 +24,7 @@
   "en": {
     "chart_national": "Uruguay · national average",
     "chart_colonia": "Colonia",
-    "chart_offer": "This farm · USD 7,500/ha",
+    "chart_offer": "This farm · USD 8,000/ha",
     "chart_estimate": "indicative approximation",
     "chart_aria": "Land price evolution in Colonia and Uruguay, in US dollars per hectare",
     "chart_unit": "USD / ha"
@@ -32,7 +32,7 @@
   "pt": {
     "chart_national": "Uruguai · média nacional",
     "chart_colonia": "Colonia",
-    "chart_offer": "Este campo · USD 7.500/ha",
+    "chart_offer": "Este campo · USD 8.000/ha",
     "chart_estimate": "aproximação indicativa",
     "chart_aria": "Evolução do preço da terra em Colonia e no Uruguai, em dólares por hectare",
     "chart_unit": "USD / ha"
@@ -40,7 +40,7 @@
   "zh": {
     "chart_national": "乌拉圭 · 全国平均",
     "chart_colonia": "Colonia",
-    "chart_offer": "本地块 · 7,500美元／公顷",
+    "chart_offer": "本地块 · 8,000美元／公顷",
     "chart_aria": "Colonia 与乌拉圭土地价格走势，以美元／公顷表示",
     "chart_unit": "美元／公顷",
     "chart_estimate": "示意近似值"
@@ -48,7 +48,7 @@
   "ja": {
     "chart_national": "ウルグアイ · 全国平均",
     "chart_colonia": "コロニア",
-    "chart_offer": "本物件 · USD 7,500/ha",
+    "chart_offer": "本物件 · USD 8,000/ha",
     "chart_estimate": "参考概算値",
     "chart_aria": "コロニアとウルグアイの地価推移（1ヘクタール当たり米ドル）",
     "chart_unit": "USD / ha"
@@ -56,7 +56,7 @@
   "ko": {
     "chart_national": "우루과이 · 전국 평균",
     "chart_colonia": "콜로니아",
-    "chart_offer": "본 토지 · USD 7,500/ha",
+    "chart_offer": "본 토지 · USD 8,000/ha",
     "chart_aria": "콜로니아와 우루과이 토지가격 추이, 헥타르당 미 달러",
     "chart_unit": "USD / ha",
     "chart_estimate": "참고용 근삿값"
@@ -135,8 +135,8 @@
     svg.append(element('path', {d: area, class: 'chart-colonia-area'}));
     marker = element('line', {x1: x(active), x2: x(active), y1: top, y2: bottom, class: 'chart-selection'});
     svg.append(marker);
-    svg.append(element('line', {x1: left, x2: width - right, y1: y(7500), y2: y(7500), class: 'chart-offer-line'}));
-    svg.append(element('text', {x: left + 8, y: y(7500) - 9, class: 'chart-offer-label'}, labels.chart_offer));
+    svg.append(element('line', {x1: left, x2: width - right, y1: y(8000), y2: y(8000), class: 'chart-offer-line'}));
+    svg.append(element('text', {x: left + 8, y: y(8000) - 9, class: 'chart-offer-label'}, labels.chart_offer));
 
     ['national', 'colonia'].forEach(name => {
       for (let i = 1; i < points.length; i += 1) {
@@ -269,7 +269,7 @@
     document.querySelectorAll('[data-intl-discount]').forEach(node => {
       const reference = Number(node.dataset.intlDiscount);
       if (!Number.isFinite(reference) || reference <= 0) return;
-      const difference = (7500 / reference - 1) * 100;
+      const difference = (8000 / reference - 1) * 100;
       node.textContent = `${difference > 0 ? '+' : difference < 0 ? '−' : ''}${decimals.format(Math.abs(difference))}%`;
     });
     describe(selected);
