@@ -12,8 +12,9 @@ Si un dato falta, escribir "a confirmar con el propietario".
   marcarse como "imagen ilustrativa".
 
 ## Enlaces Públicos Oficiales
-- **Sitio Web Oficial:** https://fastidious-klepon-6ab494.netlify.app
-- **Ficha Técnica PDF:** https://fastidious-klepon-6ab494.netlify.app/FICHA_TECNICA_CAMPO_COLONIA_115HA.pdf
+- **Sitio Web Oficial (GitHub Pages):** https://lucho-design1.github.io/campo-colonia-4752/
+- **Ficha Técnica PDF:** https://lucho-design1.github.io/campo-colonia-4752/FICHA_TECNICA_CAMPO_COLONIA_115HA.pdf
+- **Espejo previo (Netlify):** https://fastidious-klepon-6ab494.netlify.app
 
 ## Datos del anuncio y catastrales
 | Dato | Valor |

@@ -10,6 +10,10 @@ Proyecto web estático y dossier comercial/técnico independiente, extraído y d
 - `promocion/`, `crm/` — Material de difusión y plantillas de seguimiento comercial.
 - `scripts/verification/` — Pruebas automatizadas de estructura, idiomas, subdivisión y regresión del asistente.
 
+## Sitio publicado
+
+https://lucho-design1.github.io/campo-colonia-4752/ (GitHub Pages, se despliega desde `web/` con `.github/workflows/pages.yml`).
+
 ## Previsualización local
 
 ```bash
