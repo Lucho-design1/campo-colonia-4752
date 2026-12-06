@@ -2,9 +2,9 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Tag, NavigableString
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-import json, re, time
+import json, re, time, os, tempfile
 started=time.perf_counter(); count=0
-root=Path('web'); tmp=Path('/private/tmp/colonia-languages'); tmp.mkdir(exist_ok=True)
+root=Path('web'); tmp=Path(os.environ.get('COLONIA_VERIFICATION_DIR') or (Path(tempfile.gettempdir())/'colonia-languages')); tmp.mkdir(parents=True,exist_ok=True)
 def check(value,label):
  global count
  assert value,label
