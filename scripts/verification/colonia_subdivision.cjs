@@ -2,9 +2,12 @@
  * All requests in the shared fixture are intercepted. No browser or network needed.
  */
 const fs = require('node:fs');
+const path = require('node:path');
+const os = require('node:os');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
+const evidenceDir = process.env.COLONIA_VERIFICATION_DIR || path.join(os.tmpdir(), 'colonia-languages');
 const started = performance.now();
 const root = 'web/';
 const langs = ['es', 'en', 'pt', 'zh', 'ja', 'ko'];
@@ -146,7 +149,7 @@ const checks = {
     arithmetic_cases:96*31,language_cycles:langs,
     source_sha256:Object.fromEntries(['js/subdivision.js','fraccionamiento.html','css/fraccionamiento.css','js/site.js','js/assistant.js'].map(path=>[path,crypto.createHash('sha256').update(read(path)).digest('hex')])),
     limits:['DOM simulation only; browser rendering not checked','No actual external requests or messages']};
-  fs.mkdirSync('/private/tmp/colonia-languages',{recursive:true});
-  fs.writeFileSync('/private/tmp/colonia-languages/subdivision-result.json',JSON.stringify(result,null,2)+'\n');
+  fs.mkdirSync(evidenceDir,{recursive:true});
+  fs.writeFileSync(path.join(evidenceDir,'subdivision-result.json'),JSON.stringify(result,null,2)+'\n');
   console.log(JSON.stringify(result));
 })().catch(error=>{console.error(error);process.exitCode=1;});

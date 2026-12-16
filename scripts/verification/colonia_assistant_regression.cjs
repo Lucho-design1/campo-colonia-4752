@@ -1,12 +1,14 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const evidenceDir=process.env.COLONIA_VERIFICATION_DIR||require('node:path').join(require('node:os').tmpdir(),'colonia-languages');
+fs.mkdirSync(evidenceDir,{recursive:true});
 const start=performance.now();let assertions=0;
 const ok=(v,m)=>{assert.ok(v,m);assertions++;};const eq=(v,x,m)=>{assert.equal(v,x,m);assertions++;};
 const path='web/js/assistant.js';const source=fs.readFileSync(path,'utf8');
 const ctx=vm.createContext({document:{addEventListener(){}}});vm.runInContext(source,ctx,{filename:path});
 const cases={
- es:{us:['Estados Unidos','EE.UU.','EEUU','Corn Belt','Iowa','Illinois','precio de la tierra en USA'],au:['Australia','Riverina','Western Districts','precio de las tierras australianas'],ar:['Argentina','Pampa Húmeda','Pergamino','Venado Tuerto','Zona Núcleo'],uy:['precio en Colonia','comparación Uruguay','comparativa internacional','riesgo soberano','retenciones']},
- en:{us:['United States','USA','US farmland prices','Corn Belt','Iowa','Illinois'],au:['Australia','Riverina','Western Districts','Australian land prices'],ar:['Argentina','Humid Pampas','Pergamino','Venado Tuerto','Core Zone'],uy:['Colonia prices','Uruguay comparison','international comparison','sovereign risk','export duties']},
- pt:{us:['Estados Unidos','EUA','Corn Belt','Iowa','Illinois'],au:['Austrália','Riverina','Western Districts','preço das terras australianas'],ar:['Argentina','Pampa Úmida','Pergamino','Venado Tuerto','Zona Núcleo'],uy:['preço em Colonia','comparação Uruguai','comparação internacional','risco soberano','direitos de exportação']}
+ es:{us:['Estados Unidos','EE.UU.','EEUU','Corn Belt','Iowa','Illinois','precio de la tierra en USA','comparativa internacional'],au:['Australia','Riverina','Western Districts','precio de las tierras australianas'],ar:['Argentina','Pampa Húmeda','Pergamino','Venado Tuerto','Zona Núcleo'],uy:['precio en Colonia','comparación Uruguay','riesgo soberano','retenciones']},
+ en:{us:['United States','USA','US farmland prices','Corn Belt','Iowa','Illinois','international comparison'],au:['Australia','Riverina','Western Districts','Australian land prices'],ar:['Argentina','Humid Pampas','Pergamino','Venado Tuerto','Core Zone'],uy:['Colonia prices','Uruguay comparison','sovereign risk','export duties']},
+ pt:{us:['Estados Unidos','EUA','Corn Belt','Iowa','Illinois','comparação internacional'],au:['Austrália','Riverina','Western Districts','preço das terras australianas'],ar:['Argentina','Pampa Úmida','Pergamino','Venado Tuerto','Zona Núcleo'],uy:['preço em Colonia','comparação Uruguai','risco soberano','direitos de exportação']}
 };
 for(const [lang,regions]of Object.entries(cases))for(const [region,questions]of Object.entries(regions))for(const q of questions){
  const entry=ctx.getAssistantEntry(q,lang);eq(entry.link,'international',lang+' '+q+' targets comparison');
@@ -24,4 +26,4 @@ for(const lang of ['es','en','pt']){
 }
 ok(ctx.getAssistantEntry('Can you tell us the price?','en').link!=='international','English pronoun us is not a country');
 const result={status:'passed',assertions,duration_ms:+(performance.now()-start).toFixed(3),source_sha256:crypto.createHash('sha256').update(source).digest('hex')};
-fs.writeFileSync('/private/tmp/colonia-languages/assistant-regression-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
+fs.writeFileSync(require('node:path').join(evidenceDir,'assistant-regression-result.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

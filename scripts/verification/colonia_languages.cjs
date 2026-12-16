@@ -1,5 +1,9 @@
 /* Deterministic language/FAQ/financial regression checks. No network requests. */
 const fs = require('node:fs');
+const path = require('node:path');
+const os = require('node:os');
+const evidenceDir = process.env.COLONIA_VERIFICATION_DIR || path.join(os.tmpdir(), 'colonia-languages');
+fs.mkdirSync(evidenceDir, {recursive: true});
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
@@ -78,7 +82,7 @@ for (const lang of langs) {
     const url = new URL(ctx.getAssistantLinkHref(key, lang), 'https://local.invalid');
     eq(url.searchParams.get('lang'), lang, lang + ' link retains language');
     eq(url.hash, anchor, lang + ' safe anchor');
-    ok(['/inversores.html', '/tecnologia.html', '/fraccionamiento.html'].includes(url.pathname), lang + ' local destination');
+    ok(['/inversores.html', '/tecnologia.html', '/fraccionamiento.html', '/eolico.html'].includes(url.pathname), lang + ' local destination');
   }
   eq(ctx.getAssistantLinkHref('javascript:alert(1)', lang), null, 'unknown link rejected');
   for (const entry of faqs[lang]) {
@@ -127,5 +131,5 @@ eq(doublingTime(0, 0), null, 'no growth does not double');
 const result = {status: 'passed', assertions, duration_ms: +(performance.now() - start).toFixed(3),
   translation_keys: Object.fromEntries(langs.map(lang => [lang, Object.keys(dictionaries[lang]).length])),
   source_sha256: Object.fromEntries(['js/site.js', 'js/assistant.js', 'js/calculator.js', 'js/markets.js', 'js/land-chart.js'].map(path => [path, crypto.createHash('sha256').update(read(path)).digest('hex')]))};
-fs.writeFileSync('/private/tmp/colonia-languages/languages-result.json', JSON.stringify(result, null, 2) + '\n');
+fs.writeFileSync(path.join(evidenceDir, 'languages-result.json'), JSON.stringify(result, null, 2) + '\n');
 console.log(JSON.stringify(result));

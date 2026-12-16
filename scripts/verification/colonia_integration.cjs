@@ -1,10 +1,13 @@
 const fs = require('node:fs');
+const path = require('node:path');
+const os = require('node:os');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
 const start = performance.now();
 const web = process.cwd() + '/web/';
-const fixtures = '/private/tmp/colonia-languages/';
+const evidenceDir = process.env.COLONIA_VERIFICATION_DIR || path.join(os.tmpdir(), 'colonia-languages');
+fs.mkdirSync(evidenceDir,{recursive:true});
 let assertions = 0;
 const equal = (a,b,message) => { assert.equal(a,b,message); assertions++; };
 const ok = (value,message) => { assert.ok(value,message); assertions++; };
@@ -58,7 +61,7 @@ class Element {
 function materialize(tree){return typeof tree==='string'?new TextNode(tree):new Element(tree.tag,tree.attrs,tree.children.map(materialize));}
 const sourceHashes={};
 function setup(page,{query='?lang=en',saved='pt',denyStorage=false,anchor='#contenido'}={}) {
-  const html=materialize(JSON.parse(fs.readFileSync(fixtures+page+'.fixture.json','utf8')));
+  const html=materialize(JSON.parse(fs.readFileSync(path.join(evidenceDir,page+'.fixture.json'),'utf8')));
   const storage=new Map(saved?[['campo_colonia_language',saved]]:[]),events={};
   const location={href:'https://local.invalid/'+page+query+anchor,search:query,hash:anchor};
   const network=[],warnings=[];let fetchMode='success';
@@ -244,5 +247,5 @@ async function verifyInternational(env) {
   summary.push({page,scripts:env.scripts,language_cycles:['es','en','pt','zh','ja','ko'],simulated_requests:env.network.length,actual_requests:0});
  }
  const result={status:'passed',assertions,duration_ms:+(performance.now()-start).toFixed(3),pages:summary,source_sha256:sourceHashes,limits:['DOM simulation only; browser rendering not checked','All fetch calls intercepted; no real form submissions or external requests']};
- fs.writeFileSync(fixtures+'integration-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
+ fs.writeFileSync(path.join(evidenceDir,'integration-result.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));
 })().catch(error=>{console.error(error);process.exitCode=1;});
