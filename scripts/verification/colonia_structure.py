@@ -2,9 +2,9 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Tag, NavigableString
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-import json, re, time
+import json, re, time, os, tempfile
 started=time.perf_counter(); count=0
-root=Path('web'); tmp=Path('/private/tmp/colonia-languages'); tmp.mkdir(exist_ok=True)
+root=Path('web'); tmp=Path(os.environ.get('COLONIA_VERIFICATION_DIR') or (Path(tempfile.gettempdir())/'colonia-languages')); tmp.mkdir(parents=True,exist_ok=True)
 def check(value,label):
  global count
  assert value,label
@@ -106,7 +106,8 @@ check(list(dicts)==langs,'six complete dictionaries in expected order')
 for lang in langs:
  baseline=json.loads(Path('scripts/verification/fixtures/colonia_original_translation_keys.json').read_text())
  check(len(baseline)==469,lang+' original baseline includes 469 distinct keys')
- retained=[k for k in baseline if not k.startswith('mining_')]  # mining page intentionally replaced by wind-energy page
+ retired={'report_meta_description','report_page_title'}
+ retained=[k for k in baseline if not k.startswith('mining_') and k not in retired]  # mining page and unused report metadata were retired
  check(set(retained)<=set(dicts[lang]),lang+' all non-mining original keys retained')
  check(len(dicts[lang])>len(retained),lang+' new keys extend original catalog')
  check('15.921' in dicts[lang]['fz_intro'] and '19.566' in dicts[lang]['fz_intro'],lang+' both statutes explicit')

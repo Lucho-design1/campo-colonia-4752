@@ -1,0 +1,30 @@
+name: Verify static site (no deployment)
+
+on:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      COLONIA_VERIFICATION_DIR: ${{ runner.temp }}/colonia-verification
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install verifier dependency
+        run: python -m pip install beautifulsoup4==4.13.4
+      - name: Validate structure, translations and assistant
+        run: |
+          python scripts/verification/colonia_structure.py
+          node scripts/verification/colonia_languages.cjs
+          node scripts/verification/colonia_assistant_regression.cjs
